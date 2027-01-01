@@ -1,0 +1,11 @@
+2da20|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=36;g=3;w=3}가/즈/야/마/모/토
+2da70|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=52;g=8;w=3}슐/스/트/롬
+2dac0|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=64;g=14;w=3}홈/런/군
+2db10|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=43;g=4;w=3}이/가/라/시/료
+2db60|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=36;g=3;w=3}이/가/라/시/다/카
+2dbb0|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=36;g=3;w=3}화/이/트/사/이/드
+2dc00|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=43;g=4;w=3}랜/드/퀴/스/트
+2dc50|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=64;g=14;w=3}T·/우/즈
+2dca0|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=43;g=4;w=3}페/르/난/데/스
+2dcf0|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=36;g=3;w=3}아/프/로/이/카/리
+2dd40|{f=1000ff;o=ffffff3;o=ff00006;o=ffffff3;h=43;g=4;w=3}야/구/마/스/크

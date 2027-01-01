@@ -1,0 +1,171 @@
+66500|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66540|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66580|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+665c0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66600|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66640|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66680|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+666c0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66700|72,0,40,32=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,32=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66740|72,0,40,32=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,32=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+66790|72,0,40,32=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,32=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+667e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}일본 제일
+66800|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}센트럴 리그
+66820|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}퍼시픽 리그
+66900|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}요미우리 자이언츠
+66920|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}주니치 드래건스
+66940|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}요코하마 베이스타스
+66960|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}야쿠르트 스왈로스
+66980|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}히로시마 도요 카프
+669a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}한신 타이거스
+669c0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}후쿠오카 다이에 호크스
+669e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}세이부 라이온스
+66a00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}닛폰햄 파이터스
+66a20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}오릭스 블루웨이브
+66a50|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}지바 롯데 마린스
+66a70|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}오사카 긴테쓰 버펄로스
+66aa0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}센트럴 리그 타이틀 홀더
+66ad0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}퍼시픽 리그 타이틀 홀더
+66b00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}수위타자
+66b20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}홈런왕
+66b40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}타점왕
+66b60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}도루왕
+66b80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최다 안타
+66ba0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최고 출루율
+66bc0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최우수 방어율
+66be0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최다승
+66c00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최우수 구원
+66c20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최우수 중계
+66c40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최다 탈삼진
+66c60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}센트럴 월간 MVP
+66c80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}퍼시픽 월간 MVP
+66ca0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}4월
+66cc0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}5월
+66ce0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}6월
+66d00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}7월
+66d20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}8월
+66d40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}9월
+66d60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}센트럴 리그 골든 글러브
+66da0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}퍼시픽 리그 골든 글러브
+66de0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}센트럴 리그 베스트 나인
+66e10|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}퍼시픽 리그 베스트 나인
+66e40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}투수
+66e60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}포수
+66e80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}1루수
+66ea0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}2루수
+66ec0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}3루수
+66ee0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}유격수
+66f00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}외야수
+66f20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}전당 입성
+66f40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}감독
+66f60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최다 홀드
+66f80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}사와무라상
+66fa0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}신인왕
+66fe0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}야수
+67000|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=20;w=3}최고 승률
+67020|{p=4;f=ffffff;o=0000002;h=19;w=3}해당자 없음
+691c0|{p=4;u=128;a=c;f=ff0000-ffff00-ff8000-b00000;o=ffffff2;o=4000003;s=4000003,6;x=196;h=66;w=3}일본 제일
+69170|{p=4;u=128;a=c;f=0060ff-50ffa0-0060ff-003080;o=ffffff2;o=0820403;s=0820403,6;h=80;w=3;x=300}리그 우승
+6bef0|72,0,40,32=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,32=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b170|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b1b0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b1f0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b230|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b270|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b2b0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b2f0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b330|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b370|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b3c0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b410|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bcd0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bd20|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bd70|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bdc0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6be10|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6be60|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6beb0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bf40|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6bfa0|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6c000|72,0,40,33=?{l=1;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}년|112,0,192,33=??{l=1;a=l;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}페넌트 레이스
+6b460|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}일본 제일
+6b480|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}센트럴 리그
+6b4a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}퍼시픽 리그
+6b580|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}요미우리 자이언츠
+6b5a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}주니치 드래건스
+6b5c0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}요코하마 베이스타스
+6b5e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}야쿠르트 스왈로스
+6b600|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}히로시마 도요 카프
+6b620|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}한신 타이거스
+6b640|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}후쿠오카 다이에 호크스
+6b660|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}세이부 라이온스
+6b680|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}닛폰햄 파이터스
+6b6a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}오릭스 블루웨이브
+6b6d0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}지바 롯데 마린스
+6b6f0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}오사카 긴테쓰 버펄로스
+6b720|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}센트럴 리그 타이틀 홀더
+6b750|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}퍼시픽 리그 타이틀 홀더
+6b780|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}수위타자
+6b7a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}홈런왕
+6b7c0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}타점왕
+6b7e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}도루왕
+6b800|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최다 안타
+6b820|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최고 출루율
+6b840|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최우수 방어율
+6b860|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최다승
+6b880|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최우수 구원
+6b8a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최우수 중계
+6b8c0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최다 탈삼진
+6b8e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}센트럴 월간 MVP
+6b900|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}퍼시픽 월간 MVP
+6b920|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}4월
+6b940|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}5월
+6b960|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}6월
+6b980|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}7월
+6b9a0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}8월
+6b9c0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=16;w=3}9월
+6b9e0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}센트럴 리그 골든 글러브
+6ba20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}퍼시픽 리그 골든 글러브
+6ba60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}센트럴 리그 베스트 나인
+6ba90|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}퍼시픽 리그 베스트 나인
+6bac0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}투수
+6bae0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}포수
+6bb00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}1루수
+6bb20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}2루수
+6bb40|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}3루수
+6bb60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}유격수
+6bb80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}외야수
+6bba0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}전당 입성
+6bbc0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}감독
+6bbe0|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최다 홀드
+6bc00|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}사와무라상
+6bc20|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}신인왕
+6bc60|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}야수
+6bc80|{p=4;f=ffffff;o=0000002;o=c5cdff2;h=19;w=3}최고 승률
+6bca0|{p=4;f=ffffff;o=0000002;h=16;w=3}해당자 없음
+=6a230=6a230
+=6a300=6a300
+=6a3d0=6a3d0
+=6a4a0=6a4a0
+=6a570=6a570
+=6a650=6a650
+=6a6f0=6a6f0
+=6a790=6a790
+=6a830=6a830
+=6a900=6a900
+=6a9a0=6a9a0
+=6aa80=6aa80
+=6ab20=6ab20
+=6ab90=6ab90
+=6ac00=6ac00
+=6ac70=6ac70
+=6ace0=6ace0
+=6ad50=6ad50
+=6adc0=6adc0
+=6ae30=6ae30
+=6aea0=6aea0
+=6af10=6af10
+=6af80=6af80
+=6aff0=6aff0
+=6b060=6b060
+=6b100=6b100

@@ -1,0 +1,843 @@
+OREPENA:2675	오빠, 이거 유카가 학생 때
+OREPENA:2676	모아 둔 돈이야.
+OREPENA:2677	얼른 빚 갚아 버리자.
+OREPENA:2678	여보, 이거 결혼 전에
+OREPENA:2679	모은 돈이야.
+OREPENA:2680	어서 빚을 갚도록 해요.
+OREPENA:2681	 받았다.
+OREPENA:2682	긴 프로야구 인생이 막을 내렸다.
+OREPENA:2683	결코 길다곤 못 해도 내 나름대로
+OREPENA:2684	최선 다한 야구 인생이 끝났다.
+OREPENA:2685	너무나 짧은 야구 인생이 끝났다.
+OREPENA:2686	돌아보면 참 여러 일이 있었다.
+OREPENA:2687	우승을
+OREPENA:2688	회 경험했고,
+OREPENA:2689	정상도 
+OREPENA:2690	회 경험했다.
+OREPENA:2691	올스타에도 
+OREPENA:2692	CM에도
+OREPENA:2693	토크쇼에도 
+OREPENA:2694	퀴즈쇼에도 
+OREPENA:2695	여행도 
+OREPENA:2696	회 갔다.
+OREPENA:2697	골프도 
+OREPENA:2698	회 쳤다.
+OREPENA:2699	...그리고 결혼했다.
+OREPENA:2700	응? 결혼한 것뿐인가?
+OREPENA:2701	...아니, 아~무것도 없었네.
+OREPENA:2702	이것도 인생이지.
+OREPENA:2703	...생각보다 별일이 없었네.
+OREPENA:2705	알찬 인생이라 하겠다.
+OREPENA:2706	다만 결혼쯤은 하고 싶었던 것
+OREPENA:2707	같다.
+OREPENA:2708	오빠, 
+OREPENA:2709	년간 정말 수고했어.
+OREPENA:2711	번듯한 맨션도 있고.
+OREPENA:2712	번듯한 집도 장만했고.
+OREPENA:2713	으리으리한 집도 있고.
+OREPENA:2714	차도 있고.
+OREPENA:2715	아이도 얻었고.
+OREPENA:2716	돈 걱정도 없고.
+OREPENA:2717	정말 행복했어!
+OREPENA:2718	이러니까 꼭 끝난 것 같네.
+OREPENA:2719	앞으로도 평생 잘 부탁해!
+OREPENA:2720	빚이 조금 신경 쓰이지만...
+OREPENA:2721	...아니, 꽤 신경 쓰이네.
+OREPENA:2722	이제 어떡할 거야!
+OREPENA:2723	그래도 정말 행복했어!
+OREPENA:2729	분명 짧은 기간이었지만...
+OREPENA:2730	어쩔 수 없잖아.
+OREPENA:2731	앞으로의 인생도 같이 힘내
+OREPENA:2732	봐요!
+OREPENA:2733	...아아앗!
+OREPENA:2734	비시즌에 결혼하는데!
+OREPENA:2735	한테 은퇴를 뭐라 말하지...
+OREPENA:2738	해냈다! 1군으로 승격했다!
+OREPENA:2740	역시 2군이다. 기분 바꿔 가!
+OREPENA:2741	헉!...
+OREPENA:2742	꿈이 이뤄지게 노력할 뿐이다!
+OREPENA:2743	빨리 1군에 올라가고 싶다.
+OREPENA:2745	해냈다!
+OREPENA:2746	에 뽑혔다!
+OREPENA:2748	아무래도 경기 초반이 불안하군.
+OREPENA:2749	1회는 특히 조심해 던져라.
+OREPENA:2750	넌 아무래도 「이때다!」 할 때 좀
+OREPENA:2751	약하더군.
+OREPENA:2752	승리를 너무 의식하지 마라.
+OREPENA:2753	그렇게 점수를 내주고도 이기다니.
+OREPENA:2754	야수들한테 고마워해라.
+OREPENA:2755	뭐, 너한텐 그런 운이 있는 것처럼
+OREPENA:2756	보인다.
+OREPENA:2757	좋은 투구였는데... 못 이겼군.
+OREPENA:2758	야수 탓 마라.
+OREPENA:2759	오늘은 좌투수도 문제없는 좋은 타격
+OREPENA:2760	이었다.
+OREPENA:2761	역시 끈기남
+OREPENA:2763	오늘은 끈질긴 타석을 보여 줬다.
+OREPENA:2764	앞으로도 끈덕진 타격으로 가라!
+OREPENA:2765	절대 포기 않는 자세는 역시로군.
+OREPENA:2766	늘 뭔가 해 줄 듯한 분위기를
+OREPENA:2767	지닌 녀석이야.
+OREPENA:2768	절대 포기하지 않는 타격, 역시
+OREPENA:2769	훌륭했다!
+OREPENA:2770	오늘 안타가 전부 밀어친 거라니.
+OREPENA:2771	네가 밀어치기 천재란 건 누구나
+OREPENA:2772	인정하는 바다.
+OREPENA:2773	하지만 좀 더 당겨 장타를 노려
+OREPENA:2774	보는 스타일도 괜찮지 않겠나?
+OREPENA:2775	밀어치기를 통달하려는 건가?
+OREPENA:2776	뭐, 노력해 봐라.
+OREPENA:2777	오늘 밀어친 홈런은 정말 예술
+OREPENA:2779	그거야말로 네 장점이지!
+OREPENA:2780	오늘 밀어친 홈런은 정말 좋았
+OREPENA:2781	다!
+OREPENA:2782	오늘 느낌을 잊지 말고 노력해서
+OREPENA:2783	그 타격을 통달해 봐라.
+OREPENA:2784	요즘 상태는
+OREPENA:2786	응? 피로가 쌓인 것 같군.
+OREPENA:2787	평소 연습을 폼 체크 같은 가벼운
+OREPENA:2788	것으로 해 둬라.
+OREPENA:2789	그리고 노는 것도 적당히 해라.
+OREPENA:2790	응? 다리가 아픈 모양이군.
+OREPENA:2791	다치기 전에 재활로 완전히
+OREPENA:2792	고쳐 둬라.
+OREPENA:2793	응? 허리가 아픈 모양이군.
+OREPENA:2796	응? 어깨가 아픈 모양이군.
+OREPENA:2799	응? 팔꿈치가 아픈 모양이군.
+OREPENA:2802	응? 너, 몸이 엉망이잖아.
+OREPENA:2803	재활로 완전히 고쳐 둬라.
+OREPENA:2804	뭔가 곤란한 일은 없나?
+OREPENA:2805	없습니다
+OREPENA:2806	돈이 없다
+OREPENA:2809	그럼 됐다.
+OREPENA:2810	으음~ 돈 문제인가...
+OREPENA:2811	미안하지만 못 도와준다.
+OREPENA:2812	뭐, 조금만 조언해 주지.
+OREPENA:2813	역시 경기에서 활약해 연봉을 올리는
+OREPENA:2814	게 제일이다.
+OREPENA:2815	그리고 너무 놀지 마라.
+OREPENA:2816	평소 경기라도 극적으로 활약하면
+OREPENA:2817	감독님이 용돈을 주시는 경우도
+OREPENA:2818	있다.
+OREPENA:2819	빚(소지금 마이너스)만은 절대로
+OREPENA:2820	지지 않도록.
+OREPENA:2822	능력이 안 올라
+OREPENA:2823	여친이 없다
+OREPENA:2824	처음으로
+OREPENA:2826	너는 이제부터 성장기에 들어가려
+OREPENA:2827	하는 참이다.
+OREPENA:2828	이제부터가 승부다.
+OREPENA:2829	그래? 내가 보기에 너는 지금
+OREPENA:2830	한창 야구 선수로서 성장기를 맞은
+OREPENA:2831	것처럼 보이는데.
+OREPENA:2832	평소 연습은 이것저것 바꿔 보고
+OREPENA:2833	있나?
+OREPENA:2834	지친 것 아니냐?
+OREPENA:2835	그래.
+OREPENA:2836	너도 이제 야구 선수로는 완성된
+OREPENA:2837	느낌이군.
+OREPENA:2838	솔직히 더 이상 큰 능력 향상을
+OREPENA:2839	기대하긴 어려울지도 모른다.
+OREPENA:2840	평소에 지금 능력을 되도록 유지해
+OREPENA:2841	갈 노력이 필요해.
+OREPENA:2842	네가 힘을 낼 때는 아직 멀었다
+OREPENA:2843	걱정 마라.
+OREPENA:2844	느긋하게 야구를 대해라.
+OREPENA:2845	이봐, 이미 결혼했잖아!
+OREPENA:2846	참 나, 무슨 생각이냐.
+OREPENA:2847	이제 좀 정착하는 게 어떠냐.
+OREPENA:2848	...야구 상담인가 했더니...
+OREPENA:2849	뭐, 너도 이제 나이가 찼지.
+OREPENA:2850	그런데 아는 사람 하나도 없나?
+OREPENA:2851	보통 놀러 갔을 때 같은 때 알게
+OREPENA:2852	되는 법인데...
+OREPENA:2853	거 왜, 경기 후 구장에도 예쁜
+OREPENA:2854	스포츠 캐스터라던가?
+OREPENA:2855	아... 아나운서인가.
+OREPENA:2856	뭐, 아무래도 좋지만 그런 아가씨도
+OREPENA:2857	있잖아.
+OREPENA:2858	마음만 먹으면 다쳤을 때 간 병원
+OREPENA:2859	에서도...
+OREPENA:2860	뭐 됐다... 무슨 얘기를 하는지
+OREPENA:2861	모르게 돼 버렸군.
+OREPENA:2862	아무튼 활약해라!
+OREPENA:2863	이쪽이 쫓아다니지 않아도 상대가
+OREPENA:2864	쫓아올 정도의 선수가 돼라!
+OREPENA:2865	관두고 싶다
+OREPENA:2866	처음으로
+OREPENA:2867	뭐!? 진심이냐?
+OREPENA:2868	정말 은퇴할 거냐?
+OREPENA:2870	농담이죠
+OREPENA:2871	나 참...
+OREPENA:2872	농담도 정도껏 해라
+OREPENA:2873	...알았다.
+OREPENA:2874	마음을 정한 모양이군.
+OREPENA:2875	좋아, 감독님께 전하지.
+OREPENA:2882	1군에 오르려면?
+OREPENA:2883	매일이 따분하다
+OREPENA:2886	빨리 1군에 올라가게 노력해라!
+OREPENA:2887	글쎄.
+OREPENA:2888	우선 2군 경기에서 결과를 내라.
+OREPENA:2889	활약 못 하면 평생 안 써 줘도
+OREPENA:2890	할 말 없다.
+OREPENA:2891	가능하면 10이닝 방어율을 2점대로
+OREPENA:2892	유지할 정도는 됐으면 한다.
+OREPENA:2893	물론 승리나 세이브까지 있으면
+OREPENA:2894	최고지.
+OREPENA:2895	20타수에 타율 2할7푼 이상은
+OREPENA:2896	쳐 주면 좋겠군.
+OREPENA:2897	물론 홈런이나 타점까지 있으면
+OREPENA:2899	다만 넌 감독님께 준 인상이 약한
+OREPENA:2900	게 문제로군.
+OREPENA:2901	활약해서 좋은 인상을 줄 필요가
+OREPENA:2902	있겠군.
+OREPENA:2903	또 평소 연습으로 능력을 올리는
+OREPENA:2904	거다.
+OREPENA:2905	...딱 잘라 말하는군.
+OREPENA:2906	하긴 1년차엔 기숙사 살이에 경기와
+OREPENA:2907	연습뿐이니까.
+OREPENA:2908	하지만 1군에 오를 때까진 참는
+OREPENA:2909	수밖에.
+OREPENA:2910	1군에 오르면 히어로 인터뷰나
+OREPENA:2911	상품, 올스타 등 여러 목표가
+OREPENA:2912	있다.
+OREPENA:2913	우승, 일본 제일이라는 큰 목표가
+OREPENA:2914	있는 건 말할 것도 없겠지.
+OREPENA:2915	우선 1군, 그리고 올해를 버텨
+OREPENA:2916	봐라!
+OREPENA:2917	아무튼 1군에 오를 수밖에.
+OREPENA:2923	1군에서 성적을 내면 수입도 늘고
+OREPENA:2924	인생도 더 넓어진다.
+OREPENA:2926	행 이적 결심!
+OREPENA:2927	새 팀에서 힘내자!
+OREPENA:2928	그리고...
+OREPENA:2929	결국
+OREPENA:2930	에 잔류한다.
+OREPENA:2931	그렇게 정했으면 마음을 다잡고
+OREPENA:2932	우승을 향해 힘내자!
+OREPENA:2934	일 로테이션은
+OREPENA:2935	너한테 맞나?
+OREPENA:2936	맞습니다
+OREPENA:2937	간격을 더 늘려 주세요
+OREPENA:2938	간격을 줄여 주세요
+OREPENA:2939	이봐, 마음은 알겠지만...
+OREPENA:2940	지금 간격이 한계다. 무리는 마라.
+OREPENA:2941	좋아, 지금 간격대로 가자!
+OREPENA:2942	야! 장난도 적당히 해라!
+OREPENA:2943	간격을 더 늘려서 어쩌려고!
+OREPENA:2944	지금까지의 간격대로 간다!
+OREPENA:2948	내일은 고대하던 월급날!
+OREPENA:2949	그런데 여전히 빚 생활인가...
+OREPENA:2951	드디어 빚 생활과 작별할 듯!
+OREPENA:2953	이달은 위험했다~!
+OREPENA:2954	내일은 기쁜 월급날!
+OREPENA:2955	응? 전화가 울리네.
+OREPENA:2956	누구지?
+OREPENA:2957	아,
+OREPENA:2959	시호인데요.
+OREPENA:2960	식사라도 어때요?
+OREPENA:2963	마유미예요.
+OREPENA:2964	저, 내일 비번인데요.
+OREPENA:2965	괜찮으면 식사라도 어때요?
+OREPENA:2968	사유리인데.
+OREPENA:2969	좋은 가게를 아는데,
+OREPENA:2970	같이 어때?
+OREPENA:2971	여보세요,
+OREPENA:2973	아키코예요
+OREPENA:2974	내일 식사 같이 안 할래요?
+OREPENA:2977	미카예요~!
+OREPENA:2978	내일 밥 먹으러 안 갈래요?
+OREPENA:2979	조용하고 좋은 가게를 알아요.
+OREPENA:2980	요코인데.
+OREPENA:2981	내일 한가하면 식사라도 어떨까.
+OREPENA:2984	카오리예요
+OREPENA:2985	분명 실수령은
+OREPENA:2986	이었나요?
+OREPENA:2987	가끔은 식사 어때요?
+OREPENA:2988	안녕,
+OREPENA:2990	에미야~! 잘 지내?
+OREPENA:2991	있지, 나 내일 엄청 한가한데
+OREPENA:2992	한턱 안 쏠래?
+OREPENA:2993	아, 오빠? 유카야~
+OREPENA:2994	나랑 놀아 줄래?
+OREPENA:2995	다음에
+OREPENA:2996	그럼 기대하고 있을게요!
+OREPENA:2997	네? 그래요...?
+OREPENA:2998	알았어요.
+OREPENA:2999	다행이다!
+OREPENA:3000	그럼 내일 기대할게요!
+OREPENA:3001	...그래요.
+OREPENA:3002	바쁜데 미안해요.
+OREPENA:3003	OK? 그럼 내일 봐!
+OREPENA:3004	늦지 마.
+OREPENA:3005	뭐? 내 초대를 거절해?
+OREPENA:3006	믿을 수 없어...
+OREPENA:3007	정말이에요? 기뻐요.
+OREPENA:3008	그럼 내일 기대하고 있을게요.
+OREPENA:3009	그래요? 알겠어요.
+OREPENA:3010	미안해요, 바쁘신데.
+OREPENA:3011	만세! 미카는 기뻐요!
+OREPENA:3012	그럼 내일 눈에 안 띄게 하고
+OREPENA:3013	갈게요~!
+OREPENA:3014	왜요~? 미카가 싫어요?
+OREPENA:3015	흥, 흥!
+OREPENA:3016	응, 내일 기다릴게.
+OREPENA:3017	그래. 그럼 됐어.
+OREPENA:3018	또 봐.
+OREPENA:3019	결정! 약속한 거다!
+OREPENA:3020	어어? 안 돼?
+OREPENA:3021	뭐, 할 수 없나.
+OREPENA:3022	그럼 또!
+OREPENA:3023	야호! 기대된다~!
+OREPENA:3024	배를 잔뜩 비워 둘게!
+OREPENA:3025	그렇구나~ 아쉽다~!
+OREPENA:3026	야호! 유카 예쁘게 꾸미고
+OREPENA:3027	갈 거야!
+OREPENA:3028	으, 할 수 없지
+OREPENA:3029	유카, 참을게.
+OREPENA:3030	데이트를 거절했습니다.
+OREPENA:3031	대출금도 갚아야 하니 착실히 모아
+OREPENA:3032	둘까, 아니면 뭔가 살까...
+OREPENA:3033	아이를 위해 착실히 모아 둘까,
+OREPENA:3034	아니면 뭔가 살까...
+OREPENA:3035	결혼도 했으니 함부로 써 버리면
+OREPENA:3036	안 되겠지...
+OREPENA:3037	윽! 전화다.
+OREPENA:3038	오늘 월급날이네!
+OREPENA:3039	대출이 남았으니까 소중히
+OREPENA:3040	쓰자~
+OREPENA:3041	돈은 소중히 쓰자~
+OREPENA:3042	낭비하면 안 돼.
+OREPENA:3043	오늘 월급날이야
+OREPENA:3044	대출이 남았으니까 멋대로
+OREPENA:3045	쓰면 안 돼요.
+OREPENA:3046	계좌는 확인하고 있으니 함부로
+OREPENA:3048	독신이니 놀러 가거나 차 사거나
+OREPENA:3049	자유롭게 쓸까.
+OREPENA:3050	오늘은
+OREPENA:3051	 씨와 밥 약속!
+OREPENA:3053	와 밥 약속!
+OREPENA:3055	와 밥 약속!
+OREPENA:3056	조금 일찍 약속 장소에 도착했다.
+OREPENA:3057	미안해요~!
+OREPENA:3058	기다렸죠?
+OREPENA:3060	여기예요~!
+OREPENA:3061	자, 갈까요?
+OREPENA:3062	미안 미안, 늦었네.
+OREPENA:3063	자, 갈까요!
+OREPENA:3065	밤늦게 미안해요.
+OREPENA:3066	미안해요~
+OREPENA:3067	늦어 버렸다!
+OREPENA:3068	그럼 갈까요!
+OREPENA:3069	안녕하세요,
+OREPENA:3071	나, 배가 고파서...
+OREPENA:3072	얼른 먹으러 가자.
+OREPENA:3074	기다렸어요.
+OREPENA:3077	배고파아~!
+OREPENA:3078	빨리 밥 먹으러 데려가~!
+OREPENA:3079	오빠~!
+OREPENA:3080	기다렸어?
+OREPENA:3081	자, 뭐 먹으러 갈까?
+OREPENA:3082	어라?
+OREPENA:3083	방금 뭔가 번쩍했는데...
+OREPENA:3084	설마... 찍힌 거야?
+OREPENA:3085	뭘까, 방금 그 소리?
+OREPENA:3086	잠깐! 누구야?
+OREPENA:3087	멋대로 사진을 찍다니!
+OREPENA:3088	어머?
+OREPENA:3089	방금 뭔가 번쩍이지 않았나요?
+OREPENA:3090	기분 탓일까요.
+OREPENA:3091	아! 당했다!
+OREPENA:3092	잠깐~! 방금 사진 찍은 거 누구야~?
+OREPENA:3093	소속사를 통해~
+OREPENA:3094	아.
+OREPENA:3095	사진 찍힌 것 같아.
+OREPENA:3096	뭐, 괜찮지?
+OREPENA:3097	와!
+OREPENA:3098	방금 사진 찍혀 버렸어!
+OREPENA:3099	이거 스캔들인 거야!?
+OREPENA:3101	방금 그거 카메라 플래시지?
+OREPENA:3102	특종 잡힌 거야?
+OREPENA:3103	어느 잡지사일까!
+OREPENA:3104	내일 스포츠 신문에 실릴까?
+OREPENA:3105	우후, 기대된다~
+OREPENA:3106	아, 뭔가 사진 찍혀 버렸어!
+OREPENA:3107	그래도 뭐 괜찮지~
+OREPENA:3108	오빠랑 유카 사이인걸.
+OREPENA:3109	특종으로 찍히고 말았다...
+OREPENA:3112	와 식사했다!
+OREPENA:3113	에게 호감을 샀다!
+OREPENA:3114	우와~!
+OREPENA:3115	 썼다.
+OREPENA:3116	모처럼의 올스타인데 기용되지
+OREPENA:3117	못했다...
+OREPENA:3118	거물이 돼서 본때를 보여 주마!
+OREPENA:3119	사람에겐 저마다 타고난 재능이란
+OREPENA:3120	게 있다.
+OREPENA:3121	노력하면 할수록 힘이 쑥쑥 자란다는
+OREPENA:3122	건 원래부터 재능이 있다는
+OREPENA:3124	반대로 아무리 노력해도 못 넘는 벽
+OREPENA:3125	이란 것이 존재한다.
+OREPENA:3126	자신의 한계라는 거지.
+OREPENA:3127	...즉, 하고 싶은 말이 뭐냐면
+OREPENA:3128	말이지...
+OREPENA:3129	자기 재능을 잘 파악해 효율적으로
+OREPENA:3130	연습하는 게
+OREPENA:3131	좋단 거다.
+OREPENA:3132	드디어 꿈의 저택 구입
+OREPENA:3133	게다가 대출 없음!
+OREPENA:3134	이제 결혼인가?
+OREPENA:3135	이제 아이가 태어나길 기다릴까?
+OREPENA:3136	이 저택을 유지하려면 앞으로
+OREPENA:3137	더욱더 야구에 전념해야지!
+OREPENA:3138	그녀들에게 좋은 인상을 줬다!
+OREPENA:3139	드디어 집 구입!
+OREPENA:3140	더욱더 야구에 몰두해야지!
+OREPENA:3141	장차 넌 어떤 투수가 되고 싶나?
+OREPENA:3142	사양 말고 말해 봐.
+OREPENA:3143	중계 에이스
+OREPENA:3144	최강 마무리
+OREPENA:3145	호오, 역시 선발인가.
+OREPENA:3146	신경 쓰지 마. 확인이야.
+OREPENA:3147	역시 그런가.
+OREPENA:3148	하지만 스태미나를 더 기를 필요가
+OREPENA:3150	신경 쓰지 마.
+OREPENA:3151	확인한 거야.
+OREPENA:3152	중계 에이스인가...
+OREPENA:3155	최강 마무리인가...
+OREPENA:3159	네가 목표하는 방향은 그대로냐?
+OREPENA:3161	중계
+OREPENA:3162	뒷문
+OREPENA:3164	음, 뭐 생각해 두지.
+OREPENA:3165	역시 중계 에이스인가...
+OREPENA:3167	역시 최강 마무리인가...
+OREPENA:3169	그나저나 심심하네.
+OREPENA:3170	뭔가 재미있는 일 없을까.
+OREPENA:3171	시간 나면 연습
+OREPENA:3172	동료와 밤거리로 나간다
+OREPENA:3173	이대로 TV를 계속 본다
+OREPENA:3174	그래! 빈둥거릴 시간이
+OREPENA:3175	있으면 연습뿐이다!
+OREPENA:3178	그래!
+OREPENA:3179	팀 동료를 불러서 놀러나 갈까!
+OREPENA:3180	팀 동료와 밤거리를 즐겼다!
+OREPENA:3182	나가기도 귀찮으니 이대로 빈둥빈둥
+OREPENA:3183	있을까.
+OREPENA:3185	오늘 예정된 경기는 비 때문에
+OREPENA:3186	취소되고 말았다.
+OREPENA:3187	모처럼 의욕이 났는데...
+OREPENA:3188	맥 빠지네.
+OREPENA:3190	피로가 쌓여 있어서 좋은 휴식이
+OREPENA:3192	조금 지쳐 있어서 좋은 휴식이
+OREPENA:3194	뭐, 피로도 풀리니 괜찮네.
+OREPENA:3195	오늘은 상태도 별로였으니 기분 전환
+OREPENA:3196	하기 딱 좋다.
+OREPENA:3197	귀가 후 느긋이 TV 감상
+OREPENA:3198	요즘 꽤 피로가 쌓였지만 아이의
+OREPENA:3199	잠든 얼굴에 힘이 솟는다.
+OREPENA:3200	옆에서 자는 아이의 얼굴을 보면
+OREPENA:3201	내가 지쳤다는 것도 잊고 의욕이
+OREPENA:3202	솟아난다.
+OREPENA:3203	오빠, 피곤해 보이네~
+OREPENA:3204	마사지해 줄게.
+OREPENA:3205	여보, 많이 피곤해 보여.
+OREPENA:3206	마사지해 줄게요.
+OREPENA:3207	오빠, 조금 피곤한 것 같아.
+OREPENA:3208	자, 유카 특제 주스야.
+OREPENA:3209	여보, 좀 피곤해 보여.
+OREPENA:3210	자, 특제 주스.
+OREPENA:3211	늦게까지 TV 보면 안 돼.
+OREPENA:3212	지치지 않게 일찍 자요.
+OREPENA:3213	드디어 팬이 50만 명을 돌파해
+OREPENA:3214	후원회가 생겼다!
+OREPENA:3215	정신적으로 뒷받침해 주거나
+OREPENA:3216	친목도 다지고...
+OREPENA:3217	요컨대 더 많은 응원을 기대할 수
+OREPENA:3218	있다!
+OREPENA:3219	윽! 하지만 이 정도로 컨디션을
+OREPENA:3220	망칠 순 없다!
+OREPENA:3221	머릿속에 후원회 사람들과 팬들의
+OREPENA:3222	얼굴이 떠오른다...
+OREPENA:3223	오빠?
+OREPENA:3224	오빠 맞지! 나야, 나,
+OREPENA:3225	유카! 오랜만이야!
+OREPENA:3226	오랜만이다!
+OREPENA:3227	누구
+OREPENA:3228	오빠, 야구 선수가 되는 꿈
+OREPENA:3229	이뤘구나!
+OREPENA:3230	대단하다~ 유카, 감탄했어.
+OREPENA:3231	유카, 대학 붙어 여기 살고
+OREPENA:3232	있어.
+OREPENA:3233	다음에 시간 나면 또 만나자!
+OREPENA:3234	그럼 안녕! 오빠!
+OREPENA:3235	소꿉친구 유카와 만남!
+OREPENA:3236	어!? 기억 안 나?
+OREPENA:3237	옛날에 근처에 살았잖아.
+OREPENA:3238	아, 그러고 보니
+OREPENA:3239	몰라!
+OREPENA:3240	생각났어!?
+OREPENA:3242	맞아 맞아, 오빠 야구 선수가
+OREPENA:3243	되는 꿈 이뤘구나!
+OREPENA:3250	너, 너무해...
+OREPENA:3251	모처럼 대학에 붙어서 오빠
+OREPENA:3252	근처에 살게 됐는데.
+OREPENA:3253	그래도... 모르면 할 수
+OREPENA:3254	없지.
+OREPENA:3255	혹시 생각나면 말 걸어 줘.
+OREPENA:3256	유카
+OREPENA:3258	방에서 쉬고 있는데 전화가 울렸다.
+OREPENA:3259	여보세요?
+OREPENA:3260	본가 어머니다.
+OREPENA:3261	옛날에 옆집 살던 소꿉친구
+OREPENA:3262	유카 기억나니?
+OREPENA:3263	아, 물론이지!
+OREPENA:3264	누구야?
+OREPENA:3265	그 유카가 이번에 대입 시험
+OREPENA:3266	보러 갈 거야.
+OREPENA:3267	얘도 참.
+OREPENA:3268	기억 안 나니?
+OREPENA:3269	뭐, 그건 그렇고 그 유카가
+OREPENA:3270	대입 시험 보러 그리 간단다.
+OREPENA:3271	만나면 잘 챙겨 주렴.
+OREPENA:3272	집에서 느긋하게 있는데...
+OREPENA:3273	이겼네~
+OREPENA:3274	같이 뉴스라도 보면서 밥
+OREPENA:3275	먹자!
+OREPENA:3276	유카와 즐겁게 식사했다!
+OREPENA:3279	아, 오빠, 유카야~
+OREPENA:3280	한가하면 드라이브 가자!
+OREPENA:3281	어떻게 할까?
+OREPENA:3282	받아들인다
+OREPENA:3283	거절한다
+OREPENA:3284	만세! 그럼 데리러 와 줘!
+OREPENA:3285	으으... 그래?
+OREPENA:3286	알았어. 유카, 포기할게.
+OREPENA:3287	골프공도 쌓여 있으니
+OREPENA:3288	잠깐 골프 연습장에라도 가 볼까?
+OREPENA:3289	가자!
+OREPENA:3290	그만두자
+OREPENA:3291	좋아! 스트레스 풀고 올까!
+OREPENA:3292	골프 연습장에서 100개쯤 쳤다.
+OREPENA:3295	열심히 하네.
+OREPENA:3296	나도 연습장에 자주 와.
+OREPENA:3297	남의 샷만 보고 있으면
+OREPENA:3298	괜히 막 치고 싶어져서.
+OREPENA:3299	근데
+OREPENA:3300	 씨 지금
+OREPENA:3301	시즌 중이지?
+OREPENA:3302	컨디션 망치지 마.
+OREPENA:3304	역시 그만두자.
+OREPENA:3305	시즌 중인데 다치기라도 하면 큰일.
+OREPENA:3306	오늘 시구식에는 아이돌 미카가
+OREPENA:3307	등장.
+OREPENA:3308	노바운드로 멋지게 포수
+OREPENA:3309	미트에 던져 넣었다.
+OREPENA:3310	 씨! 봤어요!?
+OREPENA:3311	제대로 미트에 던졌죠~!
+OREPENA:3312	게다가 타자가 헛스윙했어요!
+OREPENA:3313	프로 선수가 헛스윙했다고요!
+OREPENA:3314	...무척 기뻐한다.
+OREPENA:3315	그 뒤 한동안 미카와 잡담을 했다.
+OREPENA:3316	무려 1군 시구식에는 아이돌
+OREPENA:3317	미카가 나왔다고 한다.
+OREPENA:3319	 호조
+OREPENA:3320	연승!
+OREPENA:3326	 아픈
+OREPENA:3327	연패...
+OREPENA:3332	이런 때에도 후원회를 비롯해 팬들
+OREPENA:3333	모두가 응원해 주고 있다.
+OREPENA:3334	그 기대를 저버리긴 싫다!
+OREPENA:3335	평소 연습을 골라 주세요
+OREPENA:3336	이 집을 구입하겠습니까?/→예＿＿아니요
+OREPENA:3337	이 집을 구입하겠습니까?/＿예＿→아니요
+OREPENA:3338	이 차를 구입하겠습니까?/→예＿＿아니요
+OREPENA:3339	이 차를 구입하겠습니까?/＿예＿→아니요
+OREPENA:3340	이 차를 매각하겠습니까?/→예＿＿아니요
+OREPENA:3341	이 차를 매각하겠습니까?/＿예＿→아니요
+OREPENA:3342	이전 화면으로 갑니다
+OREPENA:3343	구입 화면으로 감
+OREPENA:3344	그녀에게 청혼합니다
+OREPENA:3345	이미 가지고 있는 집입니다.
+OREPENA:3346	총자산이 부족합니다./{2}총자산=소지금+집 매각액-대출
+OREPENA:3347	소지금이 부족해요.
+OREPENA:3348	집을 살 만한 수입이 없습니다.
+OREPENA:3349	집 대출이 남아 있습니다.
+OREPENA:3350	1년차엔 이사할 수 없다
+OREPENA:3351	차를 둘 수 없게 됩니다. 먼저 차를 매각하세요./{1}매각은 차고에서 합니다.
+OREPENA:3352	오늘은 이미 구입했어요.
+OREPENA:3354	차고가 없습니다.
+OREPENA:3355	차고가 비어 있지 않습니다. 먼저 차를 매각하세요./{1}매각은 차고에서 합니다.
+OREPENA:3372	폭투, 포일 제외 실책 수.
+OREPENA:3373	만루 홈런을 친 횟수.
+OREPENA:3374	9회 이후 말 공격에서 결승 홈런을 친 횟수.
+OREPENA:3375	9회 이후 말 공격에서 결승 안타를 친 횟수.
+OREPENA:3376	1회 선두타자로 홈런을 친 횟수.
+OREPENA:3377	대타 홈런을 친 횟수.
+OREPENA:3380	좌투수 상대 때의 타율.
+OREPENA:3381	우투수 상대 때의 타율.
+OREPENA:3398	연속으로 실점하지 않은 이닝 수.
+OREPENA:3399	연속 SP 획득 수.
+OREPENA:3400	일본시리즈에서 가장 활약한 선수에게 수여.
+OREPENA:3401	시즌 내내 가장 활약한 선수에게 수여.
+OREPENA:3402	시즌 내내 가장 활약한 신인에게 수여.
+OREPENA:3403	포지션별 최우수 선수에게 수여.
+OREPENA:3404	수비 베스트 나인에게 수여.
+OREPENA:3405	홈런이 가장 많은 선수에게 수여. (표시는 홈런 수)
+OREPENA:3406	규정타석을 채운 타율 1위 선수에게 수여. (표시는 타율)
+OREPENA:3407	타점이 가장 많은 선수에게 수여. (표시는 타점)
+OREPENA:3408	도루가 가장 많은 선수에게 수여. (표시는 도루 수)
+OREPENA:3409	안타가 가장 많은 선수에게 수여. (표시는 안타 수)
+OREPENA:3410	규정타석을 채운 출루율 1위 선수에게 수여. (표시는 출루율)
+OREPENA:3411	양 리그 통틀어 가장 활약한 선발 완투형 투수에게 수여.
+OREPENA:3412	규정이닝을 채운 방어율 1위 투수에게 수여. (표시는 방어율)
+OREPENA:3413	승리가 가장 많은 투수에게 수여. (표시는 승수)
+OREPENA:3414	삼진이 가장 많은 투수에게 수여. (표시는 삼진 수)
+OREPENA:3415	13승 이상 중 승률 1위 투수에게 수여. (표시는 승률)
+OREPENA:3416	세이브가 가장 많은 투수에게 수여. (표시는 세이브 수)
+OREPENA:3417	가장 활약한 중계 투수에게 수여. (표시는 릴리프 포인트)
+OREPENA:3418	홀드가 가장 많은 투수에게 수여. (표시는 홀드 수)
+PENA_INI:1	원하는 구단을 골라 페넌트레이스를 즐길 수 있습니다.
+PENA_INI:2	한 명의 프로야구 선수로서 매일을 체험할 수 있습니다.
+PENA_INI:4	-
+PENA_INI:5	-
+PENA_INI:6	-
+PENA_INI:7	-
+PENA_SUB:7	더 이상 1군 투수를 줄일 수 없습니다.
+PENA_SUB:8	더 이상 1군 야수를 줄일 수 없습니다.
+PENA_SUB:9	더 이상 2군 투수를 줄일 수 없습니다.
+PENA_SUB:10	더 이상 2군 야수를 줄일 수 없습니다.
+PENA_SUB:11	더 이상 1군 투수를 늘릴 수 없습니다.
+PENA_SUB:12	더 이상 1군 야수를 늘릴 수 없습니다.
+PENA_SUB:13	더 이상 2군 투수를 늘릴 수 없습니다.
+PENA_SUB:14	더 이상 2군 야수를 늘릴 수 없습니다.
+PENA_SUB:16	이 특수능력은 이미 최고 레벨입니다.
+PENA_SUB:18	FA 계약이 남아 있습니다.
+PENA_SUB:19	FA 계약이 아직 남아 있습니다. 수비 위치 변경을 지시할 수 없습니다.
+PENA_SUB:20	FA 계약 기간이 아직 남아 있습니다.
+PENA_SUB:21	투수 외국인 한도를 초과합니다.
+PENA_SUB:22	야수 외국인 한도를 초과합니다.
+PENA_SUB:25	외국인 한도를 넘었습니다. 1군 등록이 안 됩니다.
+PENA_SUB:26	FA 조건에 위반됩니다. 1군 등록에서 뺄 수 없습니다.
+PENA_SUB:27	트레이드 신청 중인 선수는 팀에서 뺄 수 없습니다.
+PENA_SUB:28	FA 조건이 있는 선수는 팀에서 뺄 수 없습니다.
+PENA_SUB:29	FA 기용 조건이 있는 선수는 기용법을 못 바꿉니다.
+PENA_SUB:30	현재 기록을 남길지 지울지 선택합니다. 기록을 남길까요?
+PENA_SUB:31	이 팀은 {2}외국인 한도{0}를 넘었습니다. 참가시키면 {2}외국인 한도{0}를 설정할 수 없습니다. {2}외국인 한도{0}란 외국인 선수의 1군 등록이 최대 {1}4명{0}, 야수와 투수 각각 {1}3명{0}까지인 규정입니다.
+PENA_SUB:32	{2}오리지널 팀{0}은 페넌트에 참가할 수 없습니다.
+PENA_SUB:37	 능력은 올릴 수 없습니다.
+PENA_SUB:62	신전력 도입 화면으로 돌아갑니다.
+PENA_SUB:63	발굴할 선수의 조건을 정합니다. 발굴 중에는 못 고릅니다.
+PENA_SUB:64	발굴 요청을 확인하고 중지할 수 있습니다. 요청이 없으면 못 고릅니다.
+PENA_SUB:65	획득 가능한 선수 목록을 확인합니다. 후보가 한 명도 없으면 못 고릅니다.
+PENA_SUB:138	코치에게 직접 타격 지도받기
+PENA_SUB:139	코치에게 직접 수비 지도받기
+PENA_SUB:140	코치에게 직접 주루 지도받기
+PENA_SUB:141	코치에게 직접 투구 지도받기
+PENA_SUB:142	새 구종 습득 도전
+PENA_SUB:143	삼진이 줄어든다
+PENA_SUB:144	실책이 잦지 않게 된다
+PENA_SUB:145	슬로스타터에서 벗어난다
+PENA_SUB:146	볼넷이 줄어든다
+PENA_SUB:147	일발이 없어짐
+PENA_SUB:148	투구 템포 좋아진다
+PENA_SUB:149	한가운데 실투가 준다
+PENA_SUB:150	주자에게 강해진다
+PENA_SUB:151	타자에게 속삭여 교란한다
+PENA_SUB:152	찬스를 잘 만들게 된다
+PENA_SUB:153	트레이드 신청을 중지합니다./괜찮습니까?
+PENA_SUB:154	다른 구단의 신청은 없습니다
+PENA_SUB:155	지금 트레이드를 실행 중입니다
+PENA_SUB:156	이 선수와 트레이드합니다./{2}(신청을 낸 상태라면 해제됩니다)/{0}괜찮습니까?
+PENA_SUB:163	FA 조건이 있는 선수가 포함되어 트레이드할 수 없습니다.
+PENA_SUB:164	외국인 선수가 포함되어 트레이드할 수 없습니다.
+PENA_SUB:166	트레이드 후 상대 투수가 20명을 넘어 트레이드할 수 없습니다.
+PENA_SUB:167	트레이드 후 상대 야수가 24명을 넘어 트레이드할 수 없습니다.
+PENA_SUB:168	트레이드 후 상대 1군 투수가 부족해 실행할 수 없습니다.
+PENA_SUB:169	트레이드 후 상대 1군 야수가 부족해 실행할 수 없습니다.
+PENA_SUB:170	트레이드 후 상대 투수가 20명을 넘을 수 있어 트레이드할 수 없습니다.
+PENA_SUB:171	트레이드 후 상대 야수가 24명을 넘을 수 있어 트레이드할 수 없습니다.
+PENA_SUB:175	트레이드할 수 없습니다.
+PENA_SUB:176	트레이드할 수 있는 선수가 없습니다.
+PENA_SUB:177	이 트레이드를 파기합니다./괜찮습니까?
+PENA_SUB:178	 트레이드 완료.
+PENA_SUB:179	이 조건으로 트레이드를 신청합니다./괜찮습니까?
+PENA_SUB:200	위에서
+PENA_SUB:201	위로 올랐다
+PENA_SUB:202	네.
+PENA_SUB:203	 선수의 지명 순위가
+PENA_SUB:205	위로 내렸다
+PENA_SUB:207	 선수네 팀이
+PENA_SUB:208	고시엔에 나가게 됐네.
+PENA_SUB:209	꽤 괜찮은
+PENA_SUB:210	 선수 같구먼.
+PENA_SUB:211	 선수네 팀은
+PENA_SUB:212	순조롭게 이기고 있는
+PENA_SUB:213	 듯하네.
+PENA_SUB:214	도중에 지고 만
+PENA_SUB:217	고시엔 4강에 진출했네.
+PENA_SUB:218	아주 좋은
+PENA_SUB:224	고시엔 결승에 진출했네.
+PENA_SUB:225	주목할
+PENA_SUB:226	 선수 중 하나네.
+PENA_SUB:228	아쉽게 고시엔 4강에서
+PENA_SUB:229	 패한
+PENA_SUB:231	고시엔에서 우승했네.
+PENA_SUB:232	이 선수는
+PENA_SUB:233	 올 대어
+PENA_SUB:234	라네.
+PENA_SUB:235	아쉽게 고시엔 결승서
+PENA_SUB:239	대학야구 전국대회에 나간다네.
+PENA_SUB:246	전국대회 4강에 진출했네.
+PENA_SUB:252	전국대회 결승에 진출했네.
+PENA_SUB:256	아쉽게 전국대회 4강에서
+PENA_SUB:260	전국대회에서 우승했네.
+PENA_SUB:265	아쉽게 전국 결승에서
+PENA_SUB:268	일본선수권에 출전하네.
+PENA_SUB:275	일본선수권 4강에 진출했네.
+PENA_SUB:282	일본선수권 결승에 진출했네.
+PENA_SUB:285	아쉽게 일본선수권 4강에서
+PENA_SUB:289	일본선수권에서 우승했네.
+PENA_SUB:294	아쉽게 선수권 결승에서
+PENA_SUB:297	 선수가 대회 대비
+PENA_SUB:298	맹특훈을 하는 모양일세.
+PENA_SUB:299	 군 특훈은
+PENA_SUB:300	순조로운
+PENA_SUB:302	대회 전이 기대되는구먼.
+PENA_SUB:303	나름대로 애쓰고 있다네.
+PENA_SUB:304	 선수는 특훈한 뒤로
+PENA_SUB:305	컨디션 난조
+PENA_SUB:306	라네.
+PENA_SUB:307	빨리 나아지면 좋으련만.
+PENA_SUB:308	크게 성장한
+PENA_SUB:309	 듯하다네.
+PENA_SUB:310	 선수 특훈이 끝났구먼.
+PENA_SUB:311	조금 성장한
+PENA_SUB:313	 선수 특훈이 끝난 듯한데,
+PENA_SUB:314	별 효과가 없었던 모양일세.
+PENA_SUB:315	 선수는 특훈의 무리로
+PENA_SUB:316	몸이
+PENA_SUB:317	 상하고 만
+PENA_SUB:319	대회 활약은 어려워졌구먼.
+PENA_SUB:320	타석에 선 것을 봤다는
+PENA_SUB:321	소문을 들었네.
+PENA_SUB:322	좀 더 조사해 볼까요?
+PENA_SUB:323	예
+PENA_SUB:324	아니요
+PENA_SUB:325	 선수는 좌타석도
+PENA_SUB:326	예전에 섰다고 하네.
+PENA_SUB:327	키우면
+PENA_SUB:328	 될 것 같구먼.
+PENA_SUB:329	 선수 왼쪽
+PENA_SUB:330	타석에 섰다는 건
+PENA_SUB:331	소문뿐이었던 듯하네.
+PENA_SUB:332	 선수 오른쪽
+PENA_SUB:338	 선수는 우타석도
+PENA_SUB:345	 선수는 어려서
+PENA_SUB:346	 동경했다
+PENA_SUB:347	고 하네.
+PENA_SUB:348	웬 소문이 여럿
+PENA_SUB:349	나돌고 있는 모양일세.
+PENA_SUB:350	좀 조사해 볼까요?
+PENA_SUB:353	소문을 쫓아가 보니
+PENA_SUB:354	전혀 주목받지 않던
+PENA_SUB:355	 찾았다네
+PENA_SUB:357	아무것도 얻지 못했네.
+PENA_SUB:358	헛수고였던 모양일세.
+PENA_SUB:359	시즌도 막바지에 접어들었으니
+PENA_SUB:360	정하면 어떻겠나?
+PENA_SUB:363	 선수를 1순위로 하려
+PENA_SUB:364	여러모로 힘썼다
+PENA_SUB:366	 선수를 해외 구단이
+PENA_SUB:367	눈여겨본다는 소문이 있네.
+PENA_SUB:368	 선수는 요 며칠
+PENA_SUB:369	 부진
+PENA_SUB:370	하다네.
+PENA_SUB:371	 선수는 감
+PENA_SUB:372	을 되찾은
+PENA_SUB:374	움직임이 좋다네.
+PENA_SUB:375	좋지 않은
+PENA_SUB:377	좀 걱정이구먼.
+PENA_SUB:378	 선수는 무사히
+PENA_SUB:379	감
+PENA_SUB:382	한시름 놓았네.
+PENA_SUB:383	 선수는 심한
+PENA_SUB:384	 슬럼프
+PENA_SUB:385	에 빠지고 만 듯하구먼.
+PENA_SUB:386	나을지조차 알 수 없다네.
+PENA_SUB:388	야구 관둔다
+PENA_SUB:390	아쉽지만 할 수 없지.
+PENA_SUB:391	골절을 당했다
+PENA_SUB:393	얼른 나으면 좋겠네.
+PENA_SUB:394	 선수는 변함없이
+PENA_SUB:395	치료에 전념하고 있네.
+PENA_SUB:396	 복귀한
+PENA_SUB:397	 모양이나 움직임이 나쁘네.
+PENA_SUB:398	 선수는 사고 공백을
+PENA_SUB:399	만회하려고 필사적이라네.
+PENA_SUB:400	무리하지 않으면 좋겠네.
+PENA_SUB:401	 선수가 노력해서
+PENA_SUB:402	사고가 무색한 움직임을
+PENA_SUB:403	보인다
+PENA_SUB:405	 선수는 무리하다
+PENA_SUB:406	이번엔
+PENA_SUB:407	 근육을 다치고 만
+PENA_SUB:409	이래선 기대하기 어렵네.
+PENA_SUB:410	 선수 타격이 궁금하니
+PENA_SUB:411	좀 더 조사해 보기로 하겠네.
+PENA_SUB:412	 선수 타격을 조사하니
+PENA_SUB:413	미트력이 떨어진
+PENA_SUB:414	 것을
+PENA_SUB:415	알아냈네.
+PENA_SUB:417	장타력이 떨어진
+PENA_SUB:421	삼진이 많은
+PENA_SUB:422	 것을 알아냈네.
+PENA_SUB:423	 선수 수비가 궁금하니
+PENA_SUB:425	 선수 수비를 조사하니
+PENA_SUB:426	발이 느려진
+PENA_SUB:430	어깨가 약해진
+PENA_SUB:434	수비가 서툴러진
+PENA_SUB:437	 선수 투구가 궁금하니
+PENA_SUB:439	 선수 투구를 조사하니
+PENA_SUB:440	구속이 느려진
+PENA_SUB:444	제구가 나빠진
+PENA_SUB:448	스태미나가 떨어진
+PENA_SUB:451	 선수 팀이 연습경기를
+PENA_SUB:452	한다는구먼.
+PENA_SUB:453	정찰해 볼까요?
+PENA_SUB:456	 선수는 경기서
+PENA_SUB:457	외야를 지켰다
+PENA_SUB:460	끝내기 홈런 쳤다
+PENA_SUB:463	대타 활약했다
+PENA_SUB:465	본선에서도 활약하겠구먼.
+PENA_SUB:467	실책을 저질렀다
+PENA_SUB:470	나오지 않았다네.
+PENA_SUB:477	구원으로 던졌다
+PENA_SUB:480	견제가 능했다
+PENA_SUB:483	볼넷이 많았다
+PENA_SUB:485	제구도 신경 쓰이는구먼.
+PENA_SUB:487	지쳤는지 알 수가 없었다네.
+PENA_SUB:488	표정을 잘 숨기는
+PENA_SUB:489	 모양이구먼.
+PENA_SUB:495	미트력이 올라간
+PENA_SUB:499	장타력이 올라간
+PENA_SUB:508	발이 빨라진
+PENA_SUB:512	어깨가 강해진
+PENA_SUB:516	수비가 능숙해진
+PENA_SUB:522	구속이 빨라진
+PENA_SUB:526	제구가 좋아진
+PENA_SUB:530	스태미나가 늘어난
+PENA_SUB:533	 선수가 폼 개조에
+PENA_SUB:534	힘쓰고 있는 모양일세.
+PENA_SUB:535	좋아질지 나빠질지 미묘하네.
+PENA_SUB:536	 선수의 폼 개조는
+PENA_SUB:537	아무래도 성공한 듯하네.
+PENA_SUB:538	밀어치기가 늘었다
+PENA_SUB:540	아무래도 실패한 듯하네.
+PENA_SUB:541	밀어치기가 퇴보했다
+PENA_SUB:543	 선수가 주루 연습에
+PENA_SUB:544	힘쓰고 있네.
+PENA_SUB:545	며칠 뒤에 다시 살펴보겠네.
+PENA_SUB:546	 선수는 연습 끝에
+PENA_SUB:547	주루가 능숙해진
+PENA_SUB:549	이대로 힘내 주면 좋겠구먼.
+PENA_SUB:551	달리기가 빨라진

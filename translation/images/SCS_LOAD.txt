@@ -1,0 +1,21 @@
+8bf00|68,48,186,80=`{z=1;f=ffffd5-f6f610-f6ee00;o=0020523;o=ffffff3;s=0083833,4;h=46;w=3;X=165}처음부터
+8bf70|252,48,206,80=`{z=1;f=deffe6-52f6ac-00f683;o=2900de3;o=ffffff3;s=0020ff3,4;h=46;w=3;X=150}이어서
+8bfe0|60,48,200,80=`{z=1;f=ffeeff-eebdff-c56aff;o=4a00b43;o=ffffff3;s=9452de3,4;h=36;w=3}데이터 삭제
+8ca10|0,0,336,30={f=d5ffcd-7bff73-31ff20;o=0000cd2;o=ffffff2;s=acb4ff2,3;h=21;w=3}이대로 게임을 시작하면|0,30,336,32={f=d5ffcd-7bff73-31ff20;o=0000cd2;o=ffffff2;s=acb4ff2,3;h=21;w=3}이 세이브 데이터는 지워집니다.|0,60,336,32={f=d5ffcd-7bff73-31ff20;o=0000cd2;o=ffffff2;s=acb4ff2,3;h=21;w=3}괜찮습니까?|57,92,64,40={f=ffffee-ffff6a-ffee20;o=0000cd2;o=ffffff2;s=acacff2,3;h=25;w=3}예|195,92,96,40={f=ffffee-ffff6a-ffee20;o=0000cd2;o=ffffff2;s=acacff2,3;h=25;w=3}아니요
+8ca70|0,0,304,40={f=d5ffcd-7bff73-31ff20;o=0000cd2;o=ffffff2;s=acb4ff2,3;h=26;w=3}이 데이터를 지웁니다.|48,40,200,40={f=d5ffcd-7bff73-31ff20;o=0000cd2;o=ffffff2;s=acb4ff2,3;h=25;w=3;y=-2}괜찮습니까?|39,88,64,40={f=ffffee-ffff6a-ffee20;o=0000cd2;o=ffffff2;s=acacff2,3;h=25;w=3}예|177,88,96,40={f=ffffee-ffff6a-ffee20;o=0000cd2;o=ffffff2;s=acacff2,3;h=25;w=3}아니요
+8cbf0|4,0,184,32={f=31d5b4-18acde-0041c5;o=ffffff2;s=0083ff2,2;h=21;w=3}현재 플레이 데이터|279,4,24,32=??{f=004a94;o=ffffff1;s=b4c5ff2,2;h=17;w=3}년|345,4,24,32=??{f=004a94;o=ffffff1;s=b4c5ff2,2;h=17;w=3}월|394,4,24,32=??{f=004a94;o=ffffff1;s=b4c5ff2,2;h=17;w=3}주
+8cee0|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}간바레 파워풀즈
+8cf00|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}이카리 카이저스
+8cf20|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}캣핸즈
+8cf40|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}고쿠아쿠 양키즈
+8cf60|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}1군
+8cf80|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}2군
+8cfa0|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}1군 주전
+8cfc0|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}팀 리더
+8d000|{f=ffffff;o=00007b2;s=00007b2,3;h=20;w=3}석세스 올스타즈
+8dae0|{f=ffffff;o=1852e61;o=0000a42;s=0000a42,3;h=27;g=8;w=3}구단을/골라 주세요
+8dc00|{f=f6ffbd-acff62-41ff20;o=0000ff2.5;s=0000ff2,3;o=ffffff3;h=38;w=3}간바레 파워풀즈
+8dc40|{f=f6ffbd-acff62-41ff20;o=0000ff2.5;s=0000ff2,3;o=ffffff3;h=38;w=3}이카리 카이저스
+8dc80|{f=f6ffbd-acff62-41ff20;o=0000ff2.5;s=0000ff2,3;o=ffffff3;h=38;w=3}캣핸즈
+8dcc0|{f=f6ffbd-acff62-41ff20;o=0000ff2.5;s=0000ff2,3;o=ffffff3;h=38;w=3}고쿠아쿠 양키즈
+8df70|{f=f6ffbd-acff62-41ff20;o=0000ff2.5;s=0000ff2,3;o=ffffff3;h=38;w=3}석세스 올스타즈

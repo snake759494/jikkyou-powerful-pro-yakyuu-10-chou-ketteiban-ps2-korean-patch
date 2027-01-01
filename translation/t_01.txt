@@ -1,0 +1,986 @@
+OREPENA:314	{3}연습할 메뉴를 선택하십시오
+OREPENA:315	선두와의 승차
+OREPENA:316	매직
+OREPENA:317	아직 경기 전입니다
+OREPENA:319	투
+OREPENA:320	타
+OREPENA:321	투＿수
+OREPENA:322	포＿수
+OREPENA:323	1루수
+OREPENA:326	닛폰햄
+OREPENA:331	올센트럴
+OREPENA:332	올퍼시픽
+OREPENA:336	양키즈
+OREPENA:340	-
+OREPENA:341	숙소
+OREPENA:343	 입단.
+OREPENA:344	등번호는
+OREPENA:345	오늘은 기다리던 입소 날.
+OREPENA:346	입소 전에 감독님이 한마디 한단다.
+OREPENA:347	인사하러 갔다.
+OREPENA:348	군.
+OREPENA:349	그렇게 불린다더군.
+OREPENA:350	내가 시렉스의 감독이네.
+OREPENA:351	난 서패스 감독이네.
+OREPENA:352	알고 있겠지만, 내가
+OREPENA:353	 감독이네
+OREPENA:354	이제부터 자넨
+OREPENA:356	 생활을 하게 되네.
+OREPENA:357	어서 적응해 팍팍 활약해 주게.
+OREPENA:358	생활이나 코치 소개, 연습 등의
+OREPENA:359	자세한 설명을 듣겠나?
+OREPENA:360	아뇨, 긴 설명은 됐습니다
+OREPENA:361	네, 듣고 싶습니다
+OREPENA:362	그런가.
+OREPENA:363	그럼 하루빨리 1군에 오르도록
+OREPENA:365	좋아.
+OREPENA:366	우선은
+OREPENA:367	자네가 앞으로 할 일
+OREPENA:368	부터 설명하지.
+OREPENA:369	간단하다네!
+OREPENA:370	우선 2군 경기에서 결과를 내면
+OREPENA:371	되네.
+OREPENA:372	자네의
+OREPENA:373	활약을 인정받으면 1군 승격
+OREPENA:374	이 될 걸세.
+OREPENA:375	그래, 그리고
+OREPENA:376	능력화면
+OREPENA:377	에서 연습을
+OREPENA:378	확인하고
+OREPENA:379	필요하면 설정
+OREPENA:380	해 두게.
+OREPENA:381	기초 능력부터 올리지 않으면
+OREPENA:382	결과는 안 나올 테니까.
+OREPENA:383	다!
+OREPENA:384	차든 집이든, 뭘 하든 간에
+OREPENA:387	 드네.
+OREPENA:388	결혼에도 돈이 필요하네.
+OREPENA:389	자넨 프로야구 선수로서 급료를 받고
+OREPENA:390	있네.
+OREPENA:391	연봉
+OREPENA:392	을 12등분해서
+OREPENA:393	일에 다달이 입금되고 있네.
+OREPENA:394	연봉은 1년 치 급료 전부라 보면
+OREPENA:398	도 징수되지만, 첫해는
+OREPENA:399	몰라도 되네.
+OREPENA:400	계약갱신
+OREPENA:401	 때 설명해 줄 걸세.
+OREPENA:403	에서 보게.
+OREPENA:404	시즌이 시작되면 1~3월분
+OREPENA:405	급료가 한꺼번에 입금될 걸세.
+OREPENA:406	계약금은 신세 진 분과 부모님께
+OREPENA:407	맡겼다더군... 기특하네.
+OREPENA:408	처음엔 연봉이 낮아 좋은 차나
+OREPENA:409	좋은 집은 못 사겠지만 자넨
+OREPENA:410	프로야구선수
+OREPENA:411	활약하기에 따라 연봉을
+OREPENA:412	몇 배 인상
+OREPENA:413	할 수 있다네!
+OREPENA:414	연봉 인상 협상은 12월
+OREPENA:416	때 하네
+OREPENA:417	자세한 설명은 그때 또 있을 걸세.
+OREPENA:418	프로는 냉혹하네.
+OREPENA:419	결과를 못 내면 연봉 삭감은
+OREPENA:420	물론이고,
+OREPENA:422	를 받기도 하네.
+OREPENA:423	쉽게 말해 해고라네.
+OREPENA:424	뭐,
+OREPENA:425	성공
+OREPENA:426	하느냐
+OREPENA:427	실패
+OREPENA:428	하느냐는 전부
+OREPENA:429	자네 몫
+OREPENA:430	열심히 해서 팀을 우승시키면
+OREPENA:431	보수도 받고, 팀도 자네도
+OREPENA:432	다 좋은 셈이지.
+OREPENA:433	그 돈으로 좋은 차와 집을 사서
+OREPENA:434	사생활도 충실하게 보내면 되네.
+OREPENA:435	아, 끝으로 하나 더.
+OREPENA:436	이번
+OREPENA:437	1년은 기숙사 생활
+OREPENA:438	을 명하네
+OREPENA:439	들뜨지 말고 야구에 전념하게.
+OREPENA:440	알겠나! 내 얘기는 이상일세.
+OREPENA:441	참... 코치에게 연습과 성장 얘기
+OREPENA:442	듣고 싶나?
+OREPENA:443	아뇨, 이제 그만 봐주세요
+OREPENA:444	네, 듣겠습니다
+OREPENA:446	그럼 힘내서 1군으로 올라오게.
+OREPENA:447	기다리겠네.
+OREPENA:448	그리고 뜻깊은 프로야구 인생 첫
+OREPENA:449	페넌트레이스가 개막했다.
+OREPENA:450	자넨 개막 1군일세!
+OREPENA:451	즉시 전력으로 기대하네!
+OREPENA:452	늘었다!
+OREPENA:453	아, 그렇지!
+OREPENA:454	그렇지,
+OREPENA:455	올해 등록명은 어쩔 텐가?
+OREPENA:456	지금 그대로 좋나?
+OREPENA:457	하나 확인을 깜빡했네!
+OREPENA:458	등록명은 지금 그대로 좋은가?
+OREPENA:459	(등록명, 실황 음성을 설정할
+OREPENA:460	수 있음.)
+OREPENA:461	이대로 할게요
+OREPENA:462	꼭 바꾸고 싶어요
+OREPENA:463	그런가, 그럼 됐네.
+OREPENA:464	경기 힘내게.
+OREPENA:465	좋아, 이름은 뭘로 하겠나?
+OREPENA:466	오, 「
+OREPENA:468	응? 지금 발음대로 괜찮았나?
+OREPENA:469	좋아! 이번 시즌은
+OREPENA:470	 일세!
+OREPENA:471	오늘은 드래프트 입단 회견이다.
+OREPENA:472	 선수가 인터뷰를
+OREPENA:473	하고 있다...
+OREPENA:474	: 빨리 1군에서 뛰고 싶습니다.
+OREPENA:475	프로에서 바로 활약할 자신이 있습니다.
+OREPENA:476	인터뷰어: 자신감 넘치는
+OREPENA:477	코멘트였습니다!
+OREPENA:478	허, 올해 드래프트 입단은
+OREPENA:479	아무도 없다
+OREPENA:480	트레이드나 FA로 보강하려나?
+OREPENA:481	명 입단.
+OREPENA:482	신인에게 지지 않게 분발하자!
+OREPENA:483	여어!
+OREPENA:484	곧 첫 계약 갱신이지.
+OREPENA:485	미리 네 1군 성적을 찬찬히
+OREPENA:486	봐 두는 게 좋아.
+OREPENA:487	어떤 성적을 내세울지 체크해
+OREPENA:488	두는 거야
+OREPENA:489	내세울 만한 성적이 아니었다면
+OREPENA:490	괜히 협상 안 하는 게 나을 때도
+OREPENA:491	있다고~
+OREPENA:492	오늘 성적은
+OREPENA:493	 기록했다
+OREPENA:494	 되고 말았다.
+OREPENA:495	 하고 패전 투수가 됐다.
+OREPENA:497	 기록.
+OREPENA:498	오늘 타점을
+OREPENA:499	오늘 도루를
+OREPENA:500	오늘 번트에 성공.
+OREPENA:501	오늘 볼넷을 골랐다
+OREPENA:502	오늘은 데드볼을 맞았다.
+OREPENA:503	오늘은 특별한 보고가 없다.
+OREPENA:505	타수 무안타였다...
+OREPENA:508	최종전은
+OREPENA:509	이제 다시는 마운드에 설 일이
+OREPENA:510	없다.
+OREPENA:511	안도감과 함께 쓸쓸함도 밀려온다.
+OREPENA:512	마지막 경기가 끝났다...
+OREPENA:513	마지막 경기가 끝났다
+OREPENA:514	마지막 경기 타점
+OREPENA:515	마지막 경기를 안타로 마치게
+OREPENA:516	됐다.
+OREPENA:517	마지막 경기를 홈런으로 마치게
+OREPENA:519	수고했네!
+OREPENA:520	뭐, 한동안은 푹 요양하고
+OREPENA:521	마음 내킬 때 야구 쪽 일을 찾아
+OREPENA:522	보면 어떤가?
+OREPENA:523	그럼 기다리고 있겠네.
+OREPENA:524	그 장면에서 용케 홈런을
+OREPENA:525	때려 냈구먼!
+OREPENA:526	 덕분일세!
+OREPENA:527	적지만 감독상이네!
+OREPENA:528	앞으로도 부탁하네!
+OREPENA:529	끝내기 찬스를 잘 살렸구먼!
+OREPENA:530	감독상일세! 앞으로도 부탁하네!
+OREPENA:531	만루 홈런이라니 놀랐네!
+OREPENA:532	덕분에 경기도 이길 수 있었네!
+OREPENA:533	앞으로도 믿고 있겠네!
+OREPENA:534	감독상일세. 맛난 거라도 먹고
+OREPENA:535	체력을 기르게!
+OREPENA:536	끝내기 홈런이라니!
+OREPENA:537	자네도 드라마를 만드는군!
+OREPENA:540	끝내기라니 승부사구먼!
+OREPENA:542	언제 봐도 만루 홈런은 좋군!
+OREPENA:544	감독상일세. 맛있는 거라도 먹게!
+OREPENA:545	팀은 지고 말았지만...
+OREPENA:546	그 만루 홈런은 훌륭했네.
+OREPENA:547	자넨 이대로 부탁하네!
+OREPENA:548	자네의 만루 홈런은 좋았네만
+OREPENA:549	지고 말았으니 원...
+OREPENA:550	자네는 이대로 분발해 주게.
+OREPENA:551	해냈군! 프로 첫 안타
+OREPENA:552	감독상일세, 받아 두게.
+OREPENA:553	다음엔 경기도 이겨 주게.
+OREPENA:554	해냈군! 프로 첫 홈런!
+OREPENA:555	이건 감독상일세, 받게.
+OREPENA:556	다음엔 자네 홈런으로 이겨 주게!
+OREPENA:557	훌륭한 활약이었네!
+OREPENA:558	덕분에 중요한 경기를 이겼네!
+OREPENA:559	이대로 우승을 노리고 가세!
+OREPENA:560	뭐 하나!
+OREPENA:561	이겼으니 망정이지...
+OREPENA:562	앞으로도 중요한 경기가 이어지네!
+OREPENA:563	긴장 좀 하게!
+OREPENA:564	감독에게 나쁜 인상을 주고 말았다.
+OREPENA:565	주자가 있을 때야말로 타자의 진가를
+OREPENA:566	보일 때 아닌가!
+OREPENA:567	그걸 병살이라니...
+OREPENA:568	기막혀 말도 안 나오네
+OREPENA:569	모처럼의 찬스를 날려 버리다니!
+OREPENA:570	좀 더 머리를 쓰는 타격을 하게!
+OREPENA:573	초조해 말고 차근차근 올라가세!
+OREPENA:574	이대로 분발하게!
+OREPENA:575	기합이 없어!
+OREPENA:576	프로는 결과가 전부! 정신 차리게!
+OREPENA:584	자네 활약은 훌륭했네만...
+OREPENA:585	팀이 지고 말았으니 원...
+OREPENA:586	계속 지면 우승이 멀어지네.
+OREPENA:587	또 부탁하네!
+OREPENA:589	프로는 결과가 전부!
+OREPENA:590	앞으로 전부 이긴다는 각오로 뛰게!
+OREPENA:599	좋은 활약이었네.
+OREPENA:600	어쨌든 이겨서 순위를 올려야...
+OREPENA:601	자네는 이대로 부탁하네!
+OREPENA:602	하지만 팀이 져서야...
+OREPENA:603	다음엔 이기세! 이대로 부탁하네!
+OREPENA:604	오늘 결과가 뭔가!
+OREPENA:605	이래선 이길 경기도 못 이기네!
+OREPENA:606	해이해졌구먼!
+OREPENA:614	끝내기 홈런은 훌륭했네!
+OREPENA:615	그 타석만 보면 1군에서도 바로
+OREPENA:616	통할 걸세.
+OREPENA:617	오늘 활약은 감독님도 아실 걸세.
+OREPENA:618	어쩌면 위에서 부름이 올지도
+OREPENA:619	모르네!
+OREPENA:620	끝내기라니 대단하구먼!
+OREPENA:621	이대로면 1군도 금방일세!
+OREPENA:622	만루 홈런이라니...
+OREPENA:623	제법이구먼!
+OREPENA:624	이러면 1군도 금방이겠구먼.
+OREPENA:625	대활약이구먼!
+OREPENA:626	이대로 계속 분발하게!
+OREPENA:627	이 꼴이 뭔가!
+OREPENA:628	이래선 1군은 멀어!
+OREPENA:629	코치에게 나쁜 인상을 주고 말았다.
+OREPENA:630	큰 경기를 완봉하다니 놀랍네!
+OREPENA:631	역시 
+OREPENA:632	답네!
+OREPENA:633	훌륭한 투구였네!
+OREPENA:634	이 기세로 우승을 노려 보세!
+OREPENA:635	자네 덕에 중요한 경기를 이기게
+OREPENA:637	게다가 자네도
+OREPENA:638	아닌가!
+OREPENA:639	정말 대단하구먼!
+OREPENA:640	자네도
+OREPENA:641	연승이니 완벽하구먼!
+OREPENA:642	앞으로도 잘 부탁하네!
+OREPENA:643	잘 막았구먼!
+OREPENA:644	덕분에 이길 수 있었네.
+OREPENA:646	분발한 건 알겠네만, 져 버려서는
+OREPENA:647	의미가 없네.
+OREPENA:648	다음은 믿네
+OREPENA:649	이 시기 1패의 무게를 새겨
+OREPENA:650	다음엔 분발하게!
+OREPENA:651	이 큰 경기를 놓치면 어쩌나!
+OREPENA:652	 이름이 울어
+OREPENA:653	뭘 하고 있나!
+OREPENA:654	아웃 하나도 못 잡다니...
+OREPENA:655	제법 괜찮았네.
+OREPENA:656	다음도 이대로 분발해 주게.
+OREPENA:657	이런 결과론 안 되겠군...
+OREPENA:658	더 버텨 주지 않으면 계산이
+OREPENA:659	안 서네.
+OREPENA:660	감독에게 나쁜 인상을 주고 말았다.
+OREPENA:661	좋은 투구였네.
+OREPENA:663	굉장하구먼,
+OREPENA:665	 소리 들을 만하군!
+OREPENA:666	좋지 않은가,
+OREPENA:667	이 기세를 시즌 끝까지 이어 가게!
+OREPENA:668	잘해 주었네,
+OREPENA:673	자넨 이제
+OREPENA:674	이대로 승수를 쌓아 가게!
+OREPENA:675	잘 막았구먼,
+OREPENA:676	역시 
+OREPENA:678	시즌은 기니 몸 관리 잘 하게.
+OREPENA:679	자, 좋은 것 좀 먹어 두게.
+OREPENA:680	좋은 투구를 해도 질 때는 있네.
+OREPENA:681	하지만 낙담하지 말게.
+OREPENA:682	언젠간 빛을 보네
+OREPENA:683	언제까지 끙끙대지 말고 기분을
+OREPENA:684	바꿔 보게!
+OREPENA:686	이런 투구가 계속되면 2군으로
+OREPENA:687	보내겠네!
+OREPENA:688	기합이 모자라! 기합이!
+OREPENA:699	게다가 자넨
+OREPENA:703	더구나 이제
+OREPENA:704	슬슬 이쪽도 생각을 해야겠네!
+OREPENA:705	이제 자네는
+OREPENA:706	더 물러설 데가 없네!
+OREPENA:708	적지만 맛있는 거라도 사 먹게!
+OREPENA:709	이걸로 영양 보충을 하게!
+OREPENA:710	감독상일세, 넣어 두게!
+OREPENA:711	 받았다!
+OREPENA:717	해냈군,
+OREPENA:720	이걸로 자신을 갖게나!
+OREPENA:721	훌륭했네!
+OREPENA:723	잘 막았네!
+OREPENA:724	이대로 결과를 내 가게!
+OREPENA:725	무슨 꼴인가!
+OREPENA:726	이런 결과론 1군은 멀었네!
+OREPENA:728	아직 멀었구먼!
+OREPENA:729	결과가 전부임을 명심하게!
+OREPENA:731	내용은 나쁘지 않았네만 져 버려서야
+OREPENA:732	원...
+OREPENA:733	다음엔 분발해 주게.
+OREPENA:734	이 결과를 받아들여서 다음 경기에
+OREPENA:735	살릴 수 있게 해 두게!
+OREPENA:736	꽤 괜찮은 투구였네.
+OREPENA:737	이대로 분발하면 결과는 반드시
+OREPENA:738	따라올 걸세.
+OREPENA:739	FA권을 취득했습니다.
+OREPENA:740	FA권을 쓰면 다른 구단으로 이적할
+OREPENA:741	수 있습니다
+OREPENA:742	FA권을 행사할까?
+OREPENA:743	행사하지 않는다
+OREPENA:744	FA권 설명
+OREPENA:745	몇 개 구단에서 제안이 올지
+OREPENA:746	기대된다!
+OREPENA:747	역시 FA권은 행사하지 말자.
+OREPENA:748	내년도
+OREPENA:749	에서 뛴다
+OREPENA:750	FA권을 행사하면 1월 4주째
+OREPENA:751	(춘계 캠프 직전)에 타구단으로
+OREPENA:752	이적할 수 있습니다.
+OREPENA:753	단, 1월 4주째까지 타 구단에서
+OREPENA:754	제안(조건 제시)이 없으면 현재
+OREPENA:755	구단에 남게 됩니다.
+OREPENA:756	예로 1월 4주째까지 3개 구단의
+OREPENA:757	제안이 있으면 현 구단을 포함해
+OREPENA:758	4개 구단 중 이적처를 고릅니다.
+OREPENA:759	FA권을 행사하면 그해 계약 갱신
+OREPENA:760	에선「
+OREPENA:761	협상
+OREPENA:762	과「
+OREPENA:764	은 불가하므로
+OREPENA:765	주의하십시오.
+OREPENA:766	FA권을 행사하면 다음 FA권을
+OREPENA:767	얻기까지 최소 4년이 걸립니다.
+OREPENA:768	제시받았습니다.
+OREPENA:769	 군, 자네에게
+OREPENA:770	등번호
+OREPENA:771	준비했네.
+OREPENA:772	또한
+OREPENA:773	이 추가되는
+OREPENA:774	인센티브 계약도 있네!
+OREPENA:775	좋은 답변 기다리네!
+OREPENA:776	잠깐 보세
+OREPENA:777	내일부터 1군일세. 기합 넣게!
+OREPENA:778	좋아! 1군으로 승격했다!
+OREPENA:781	해냈다! 드디어 1군으로 승격했다!
+OREPENA:782	여어! 1군 승격한 모양이네!
+OREPENA:783	의외로 빨랐네!
+OREPENA:784	다신 2군에 떨어지지 말자고!
+OREPENA:785	여어! 드디어 1군 승격인가.
+OREPENA:786	2군 생활 힘들었지!
+OREPENA:789	내일부터
+OREPENA:790	에서 힘내라!
+OREPENA:791	그리고 후딱 이사를 마치고...
+OREPENA:792	팀 동료가 말을 걸어왔다.
+OREPENA:793	오늘 경기도 이겼겠다, 모처럼의
+OREPENA:794	 거리야
+OREPENA:795	놀러 가자고!
+OREPENA:797	 거리예요!
+OREPENA:798	놀러 가시죠!
+OREPENA:799	오늘은 경기도 이겼어.
+OREPENA:801	오늘은 경기도 이겼고요
+OREPENA:803	어떡할래?
+OREPENA:804	따라간다
+OREPENA:805	거절한다
+OREPENA:806	이봐, 호텔에서 스윙하려고?
+OREPENA:807	에이, 호텔에서 스윙하게요?
+OREPENA:808	이봐, 숙소에서 스윙하려고?
+OREPENA:809	에이, 숙소에서 스윙하게요?
+OREPENA:810	이봐, 집에서 스윙하려고?
+OREPENA:811	에이, 집에서 스윙하게요?
+OREPENA:812	이봐, 호텔에서 연습하려고?
+OREPENA:813	에이, 호텔에서 연습하게요?
+OREPENA:814	이봐, 숙소에서 연습하려고?
+OREPENA:815	에이, 숙소에서 연습하게요?
+OREPENA:816	이봐, 집에서 연습하려고?
+OREPENA:817	에이, 집에서 연습하게요?
+OREPENA:818	뭐, 됐어...
+OREPENA:819	잘 가라.
+OREPENA:820	그럼 됐어요.
+OREPENA:821	다음엔 꼭 가요.
+OREPENA:822	좋아! 그래야지!
+OREPENA:823	그럼 어디 가?
+OREPENA:824	결정됐네요!
+OREPENA:825	그럼 어디로 가죠?
+OREPENA:826	맛집 순례하기
+OREPENA:827	밥 먹고 노래방
+OREPENA:828	좋은 가게 소개받기
+OREPENA:829	먹자는 거지?
+OREPENA:830	먹자는 거죠?
+OREPENA:831	그럼 오코노미야키 먹자!
+OREPENA:832	그럼 오코노미야키 먹죠!
+OREPENA:833	그럼 중국집 가자!
+OREPENA:834	그럼 중국집 가시죠!
+OREPENA:835	그럼 히츠마부시 먹자!
+OREPENA:836	그럼 히츠마부시 먹죠!
+OREPENA:837	그럼 타코야키 먹자, 타코야키!
+OREPENA:838	그럼 타코야키 먹죠!
+OREPENA:839	그럼 스테이크 먹자, 스테이크!
+OREPENA:840	그럼 스테이크 먹죠!
+OREPENA:841	그럼 라멘 먹자, 라멘!
+OREPENA:842	그럼 라멘 먹죠!
+OREPENA:844	그럼 타코야키 먹죠!
+OREPENA:845	그럼 게 먹자, 게!
+OREPENA:846	그럼 게 먹죠!
+OREPENA:847	그럼 고기 구워 먹자!
+OREPENA:848	그럼 고기 구워 먹죠!
+OREPENA:849	가자!
+OREPENA:850	가시죠!
+OREPENA:851	노래방이라.
+OREPENA:852	좋아! 밤새 불러!
+OREPENA:853	노래방이군요.
+OREPENA:854	좋아요! 밤새 부르죠!
+OREPENA:855	나한테 맡긴다고?
+OREPENA:856	좋아!
+OREPENA:857	비싸지만 좋은 가게 소개해 주지.
+OREPENA:858	제게 맡기시는군요?
+OREPENA:860	비싸지만 좋은 가게 소개할게요.
+OREPENA:861	그리하여...
+OREPENA:862	동료와 밤거리로 사라져 갔다.
+OREPENA:863	동료가 추천한 가게에서
+OREPENA:864	즐거운 시간을 보냈다
+OREPENA:865	지불했다.
+OREPENA:866	헉, 비싸...
+OREPENA:868	아침까지 동료와 노래를 불렀다!
+OREPENA:869	스트레스를 풀었다!
+OREPENA:870	이렇게 노래방에 들어와 2시간이
+OREPENA:871	지나고...
+OREPENA:872	마이크를 놓질 않아 기분 전환 삼아
+OREPENA:873	밖으로 나왔다.
+OREPENA:874	어라? 옆방 문틈 사이로 아름다운
+OREPENA:875	여성의 노랫소리가 들려
+OREPENA:876	온다.
+OREPENA:877	 씨?
+OREPENA:878	오랜만이야~!
+OREPENA:879	뭘 훔쳐봐~?
+OREPENA:880	놀랍게도 노래하던 건 에미였다!
+OREPENA:881	친구인 듯한 네댓 여자의 시선이
+OREPENA:882	일제히 이쪽을 향한다...
+OREPENA:883	있지, 온 김에 같이 노래
+OREPENA:884	해!
+OREPENA:885	즐겼다!
+OREPENA:886	이제 젊진 않군...
+OREPENA:887	예전 같은 피칭은 더는 무리겠지
+OREPENA:888	예전 같은 타격은 더는 무리겠지
+OREPENA:889	지금까지 팀을 위해 애써 주었네.
+OREPENA:890	하지만 슬슬 물러날 때인지도...
+OREPENA:891	올 시즌 은퇴를 생각해 보겠나?
+OREPENA:892	더 뛸게요
+OREPENA:893	잘 결심했네.
+OREPENA:894	쓸쓸하지만 어쩔 수 없지.
+OREPENA:895	좋아,
+OREPENA:896	하세.
+OREPENA:897	그때까지 미련이 남지 않도록
+OREPENA:898	뛰어 주게.
+OREPENA:899	그런가...
+OREPENA:901	후회 남지 않도록 힘껏 뛰게.
+OREPENA:902	음, 자넨 아직 거뜬하네!
+OREPENA:903	올해도 믿네!
+OREPENA:904	오늘부터 추계 캠프일세!
+OREPENA:905	올해 반성점을 찾아 내년을 향해
+OREPENA:906	극복해 가는 것이 과제일세!
+OREPENA:907	우승했다고 들떠 있다간
+OREPENA:908	금세 발목을 잡히게 될 걸세!
+OREPENA:909	각자 명심하고 임하도록!
+OREPENA:910	A클래스에 만족하면 발전은 없네!
+OREPENA:911	자신에게 뭐가 부족했는지 늘
+OREPENA:912	염두에 두고 임해 주게.
+OREPENA:913	올해 성적을 보면 반성점이야
+OREPENA:914	들자면 끝이 없겠네만...
+OREPENA:915	하나씩 과제를 풀어 한 걸음이라도
+OREPENA:916	우승에 다가가게 힘껏 노력해
+OREPENA:917	주게!
+OREPENA:918	올해는 아쉬운 결과로 끝났네.
+OREPENA:919	이래선 응원해 주는 팬들에게도
+OREPENA:920	면목이 없네...
+OREPENA:921	오프를 반납할 기세로 연습에
+OREPENA:922	임해 주게!
+OREPENA:923	그럼...
+OREPENA:924	자넨 이미 베테랑이니 특별히 할
+OREPENA:925	말은 없겠지만...
+OREPENA:926	자네도
+OREPENA:927	이젠 괜찮을 것 같네만...
+OREPENA:928	연습에 관해 조언을 해 줄까?
+OREPENA:929	아뇨, 됐습니다
+OREPENA:930	네, 부탁드립니다
+OREPENA:931	자넨 아직 1년 차니 뭘 연습해야
+OREPENA:932	할지 잘 모를 걸세.
+OREPENA:933	내가 조언해 주겠네.
+OREPENA:934	어디 보자...
+OREPENA:935	좋아, 맡겨 두게.
+OREPENA:937	...미안, 조언할 말이
+OREPENA:938	안 떠오르네
+OREPENA:939	다리가 아픈 것 같군.
+OREPENA:940	재활을 해 두게.
+OREPENA:941	허리가 아픈 것 같군.
+OREPENA:943	어깨가 아픈 것 같군.
+OREPENA:945	팔꿈치가 아픈 듯하군.
+OREPENA:947	몸이 만신창이군...
+OREPENA:948	재활을 충분히 해 두게.
+OREPENA:949	아니, 자네 부상 중이잖나.
+OREPENA:950	연습할 때가 아니구먼.
+OREPENA:951	푹 쉬면서 재활하게.
+OREPENA:952	꽤 피로가 쌓였구먼.
+OREPENA:953	폼 체크 정도로만 해 두게.
+OREPENA:956	아직 기본이 안 돼 있구먼.
+OREPENA:957	러닝을 해 두게.
+OREPENA:958	다시 기초부터 시작해 보는 건
+OREPENA:959	어떤가?
+OREPENA:960	스태미나와 제구를 더 올릴 필요가
+OREPENA:961	있구먼.
+OREPENA:962	많이 던져 두게.
+OREPENA:963	변화구를 더 연마해야겠군.
+OREPENA:964	변화구 연습을 해 두게
+OREPENA:965	슬슬 새 구종을 익혀 보게.
+OREPENA:966	자네라면 되네.
+OREPENA:967	마침 튜브도 있으니
+OREPENA:968	튜브 트레이닝은 어떤가?
+OREPENA:969	구속이 오를 걸세!
+OREPENA:970	...음, 딱히 단점이 없구먼.
+OREPENA:971	기분 전환 삼아 폼이라도 바꾸면
+OREPENA:973	꺼내기 어렵네만...
+OREPENA:974	과감히 야수로 전향해 보게.
+OREPENA:975	새 인생이 열릴지도 모르네.
+OREPENA:976	역시 왼손은 지금 포지션에 맞다고
+OREPENA:977	하기 어렵구먼.
+OREPENA:978	외야에 도전해 보게
+OREPENA:979	역시 타격 연마가 먼저구먼.
+OREPENA:980	프리 배팅을 해 두게!
+OREPENA:981	수비가 엉성하군.
+OREPENA:982	펑고를 받아 두게!
+OREPENA:983	역시 발을 더 써야겠구먼.
+OREPENA:984	베이스 러닝을 해 두게!
+OREPENA:985	멀리던지기는 어떤가?
+OREPENA:986	그런가, 뭐 자네라면 전적으로
+OREPENA:987	믿고 있네.
+OREPENA:988	자네 페이스대로 하게.
+OREPENA:989	...정말 괜찮은가?
+OREPENA:990	너무 무리하지 말게.
+OREPENA:991	이번 캠프는
+OREPENA:993	잘
+OREPENA:994	되면 좋겠는데...
+OREPENA:996	변화구를 습득하지 못했다.
+OREPENA:997	몸의 완쾌가 먼저다.
+OREPENA:998	이번 캠프는 재활에 힘썼다.
+OREPENA:999	오늘부터 춘계 캠프일세!
+OREPENA:1000	다들 오프 때 자율훈련으로 기본적인
+OREPENA:1001	몸은 만들어 왔겠지!
+OREPENA:1002	올해도 목표는 우승일세!
+OREPENA:1003	그러려면 이번 캠프를 알차게
+OREPENA:1004	보내 주게.
+OREPENA:1005	그리고 부상을 꼭 조심하게!
+OREPENA:1006	캠프가 끝나면 곧바로 실전이라는
+OREPENA:1007	마음가짐으로 연습에 힘써 주게!
+OREPENA:1008	작년 주전도 안심할 수 없네!
+OREPENA:1009	모두 동일선상일세!
+OREPENA:1010	작년 굴욕을 씻으려면 이 캠프에서
+OREPENA:1011	1년간 활약할 몸을 만드는 게
+OREPENA:1012	중요하네! 기합 넣게!
+OREPENA:1013	퍼시픽이 플레이오프에 돌입해
+OREPENA:1014	결과,
+OREPENA:1015	센트럴이 플레이오프에 돌입해
+OREPENA:1017	 우승을 확정.
+OREPENA:1018	어서 1군 가고 싶다...
+OREPENA:1019	플레이오프 결과,
+OREPENA:1022	1군은 플레이오프 결과,
+OREPENA:1025	팀이 플레이오프라는 대혼전!
+OREPENA:1026	우리
+OREPENA:1027	 순조롭게 이겨
+OREPENA:1028	 상대로 맞대결에 돌입!
+OREPENA:1029	플레이오프에 돌입했다
+OREPENA:1032	1군은 착착 이겨
+OREPENA:1034	1군이 플레이오프 돌입했다
+OREPENA:1035	나도 나가고 싶다...
+OREPENA:1036	상품으로
+OREPENA:1038	 받았다!
+OREPENA:1041	모처럼 골프공도 받았으니
+OREPENA:1042	골프라도 시작해 볼까?
+OREPENA:1043	시작한다
+OREPENA:1044	관둔다
+OREPENA:1045	윽!
+OREPENA:1046	오프는 일정이 꽉 찼다.
+OREPENA:1047	오프 골프는 포기했습니다.
+OREPENA:1049	올해 오프엔 골프에 도전해 보자!
+OREPENA:1050	오프에 골프 일정이 잡혔습니다!
+OREPENA:1051	돈도 들 것 같은데 그만두자.
+OREPENA:1053	또 골프나 쳐 볼까?
+OREPENA:1054	하기
+OREPENA:1055	안 함
+OREPENA:1060	올해 오프엔 골프를 치자!
+OREPENA:1062	돈도 드니 그만두자.
+OREPENA:1063	잠깐 기다려,
+OREPENA:1064	요즘 영 결과가 안 나오는군.
+OREPENA:1065	봐 줄 테니 남아서 연습하고 가게!
+OREPENA:1066	코치의 조언을 받으며 특타를
+OREPENA:1067	했다!
+OREPENA:1068	를 받고 말았다...
+OREPENA:1069	줄었다.
+OREPENA:1070	앞으로 어쩌시겠습니까?
+OREPENA:1071	타 구단에서 뛰길 희망.
+OREPENA:1072	은퇴한다
+OREPENA:1073	아직 더 뛸 수 있다!
+OREPENA:1074	타 구단행에 희망을 건다!
+OREPENA:1075	그리고...
+OREPENA:1076	내년도 야구를 할 수 있습니다.
+OREPENA:1077	마쳤다.
+OREPENA:1078	앞으로는
+OREPENA:1079	에서 힘내자!
+OREPENA:1080	어느 구단도 거들떠보지 않았다.
+OREPENA:1081	부득이
+OREPENA:1082	은퇴를 결심했다.
+OREPENA:1083	여어,
+OREPENA:1084	올해도 몇 명이 팀을 나가는 모양
+OREPENA:1086	물론 너처럼 FA권을 행사한 게
+OREPENA:1087	아니라...
+OREPENA:1088	한마디로 자유계약이란 거지
+OREPENA:1089	뭐, 너도 힘들겠지만.
+OREPENA:1090	많은 팀에서 제의가 오기를
+OREPENA:1091	바랄게.
+OREPENA:1093	넌 무사히 계약 갱신한 모양이네.
+OREPENA:1094	개중에는 팀을 떠나게 된
+OREPENA:1095	녀석들도 있대.
+OREPENA:1096	정말 남 일이 아니라니까.
+OREPENA:1097	안녕요,
+OREPENA:1098	 선배
+OREPENA:1099	무사히 계약 갱신하셨나 봐요.
+OREPENA:1101	사람들도 있다더라고요.
+OREPENA:1102	냉혹한 세계죠.
+OREPENA:1104	올해도 몇 명 그만뒀어.
+OREPENA:1105	정말 이 시기는 싫다니까...
+OREPENA:1106	...참, 너도 FA권을 행사
+OREPENA:1107	했지.
+OREPENA:1108	뭐, 자유계약과 FA권 행사는
+OREPENA:1109	같은 팀을 나가도 의미가 전혀
+OREPENA:1110	다르지.
+OREPENA:1111	많은 팀에서 부름이 오기를
+OREPENA:1112	빌게!
+OREPENA:1113	그럼 또!
+OREPENA:1116	올해도 몇 명 관뒀어요.
+OREPENA:1117	정말 이 시기는 싫다니까요...
+OREPENA:1118	...참, 선배도 FA권을 행사
+OREPENA:1119	하셨죠.
+OREPENA:1122	다르죠.
+OREPENA:1124	빌게요!
+OREPENA:1125	그럼 가 볼게요!
+OREPENA:1126	그리고
+OREPENA:1128	그 외
+OREPENA:1129	끝으로
+OREPENA:1131	이상 선수가 올해로 야구계를 떠나게
+OREPENA:1132	된 모양이다.
+OREPENA:1133	 오른 
+OREPENA:1134	에 사인했다.
+OREPENA:1135	뉴스나 신문 등에는
+OREPENA:1136	추정연봉
+OREPENA:1137	으로 발표됐다
+OREPENA:1138	 깎인 
+OREPENA:1139	에 사인...
+OREPENA:1143	에 사인.
+OREPENA:1147	내가 
+OREPENA:1148	 수석 코치네.
+OREPENA:1149	각 코치를 소개하겠네.
+OREPENA:1150	먼저 타격코치
+OREPENA:1152	, 
+OREPENA:1154	 등 타격 관련
+OREPENA:1155	기초 능력을 키워 준다네.
+OREPENA:1156	다음은 투수코치
+OREPENA:1157	 담당을 맡고 있네.
+OREPENA:1158	끝으로 수비주루코치.
+OREPENA:1161	 등 기초능력 향상에
+OREPENA:1162	힘쓰네.
+OREPENA:1163	에 코치의
+OREPENA:1165	도 포함되므로
+OREPENA:1166	어렵게 생각할 건 없네
+OREPENA:1167	어느 능력이 오르는 중인지 자세히
+OREPENA:1168	알고 싶다면
+OREPENA:1170	에서 보면
+OREPENA:1172	녹색 바
+OREPENA:1173	로 표시되어
+OREPENA:1174	있을 걸세.
+OREPENA:1175	경험치가 차면 기초 능력이나
+OREPENA:1176	특수능력이
+OREPENA:1177	상승
+OREPENA:1178	해 갈 걸세.
+OREPENA:1179	평소 연습
+OREPENA:1180	, 
+OREPENA:1181	실제 경기
+OREPENA:1182	활약한 결과
+OREPENA:1183	로 변해 가네.
+OREPENA:1184	그래, 개중에는
+OREPENA:1185	마이너스 특수능력
+OREPENA:1187	있네만, 그것들도
+OREPENA:1189	가 가득
+OREPENA:1190	차면
+OREPENA:1191	습득
+OREPENA:1192	돼 버린다네...
+OREPENA:1193	예컨대,
+OREPENA:1194	삼진만 당하면
+OREPENA:1196	삼진」 녹색 바가 늘어나네.
+OREPENA:1197	그리고 가득 차는 순간「삼진」
+OREPENA:1198	특수능력이 붙어 버리는 걸세.
+OREPENA:1199	나머진 실제로 뛰면서 몸으로 익혀
+OREPENA:1200	가게.
+OREPENA:1201	이상!
+OREPENA:1202	이런 시기지만 타격코치가
+OREPENA:1203	바뀌어 알려 두네
+OREPENA:1204	새 타격코치는
+OREPENA:1205	다들 기술을 쑥쑥 흡수해 주게!
+OREPENA:1207	 전문이라네.
+OREPENA:1209	새 타격코치는 기초 지도에
+OREPENA:1210	자신 있다더군.
+OREPENA:1212	이런 시기지만 투수코치가
+OREPENA:1214	새 투수코치는
+OREPENA:1219	새 투수코치는 기초 지도에
+OREPENA:1222	이런 시기지만 수비주루코치가
+OREPENA:1223	바뀌어 알려 두네.
+OREPENA:1224	새 수비주루코치는
+OREPENA:1230	새 수비주루코치는 기초 지도에
+OREPENA:1233	탄도가 낮아졌다
+OREPENA:1234	미트가 떨어졌다.
+OREPENA:1235	파워가 떨어졌다.
+OREPENA:1236	어깨가 약해졌다
+OREPENA:1237	주력이 떨어졌다
+OREPENA:1238	수비력이 떨어졌다
+OREPENA:1239	조금 실책하기 어려워졌다!
+OREPENA:1240	조금 실책하기 쉬워졌다.
+OREPENA:1241	구속이 떨어졌다
+OREPENA:1242	스태미나가 줄었다.
+OREPENA:1243	제구가 좋아졌다!
+OREPENA:1244	제구가 나빠졌다.
+OREPENA:1245	 습득했다!!
+OREPENA:1246	 상승했다!
+OREPENA:1247	그리고 인터뷰를 마치고
+OREPENA:1248	라커룸에 가던 중...
+OREPENA:1249	 선수
+OREPENA:1250	말씀 좀 여쭤봐도 될까요?
+OREPENA:1251	예쁜 여자 아나운서가
+OREPENA:1252	말을 걸었다!
+OREPENA:1253	파워스포 뉴스 아나운서
+OREPENA:1254	시호라고 해요.
+OREPENA:1255	오늘 대단한 활약이었어요!
+OREPENA:1256	우연이에요
+OREPENA:1257	다음 출전 때도 꼭 이길게요
+OREPENA:1258	다음 출전 땐 1점도 안 줄게요
+OREPENA:1259	다음 경기는 홈런 칠게요
+OREPENA:1260	또 그렇게 겸손을~.
+OREPENA:1261	자신 있으시네요!
+OREPENA:1262	기대할게요! 아니, 약속
+OREPENA:1263	이에요!
+OREPENA:1264	어! 장담하셨네요~.
+OREPENA:1265	그럼 기대하면서 지켜보고
+OREPENA:1266	있을게요
+OREPENA:1267	시호
+OREPENA:1271	앗!
+OREPENA:1273	해냈네, 또 영웅이 됐어!
+OREPENA:1274	시호, 다음에 출전할 경기는...
+OREPENA:1275	널 위해 꼭 이긴다
+OREPENA:1276	널 위해 10삼진 이상 잡을게
+OREPENA:1277	널 위해 1점도 안 줄게
+OREPENA:1278	널 위해 다음도 이길게
+OREPENA:1279	널 위해 홈런을 칠게
+OREPENA:1280	널 위해 홈런 2개 이상 칠게
+OREPENA:1281	널 위해 전 타석 홈런 칠게
+OREPENA:1286	인터뷰 부탁드려요!
+OREPENA:1287	대단한 활약이었어요!
+OREPENA:1288	글쎄요, 다음에 나갈 경기는...
+OREPENA:1289	꼭 이길게요
+OREPENA:1290	10삼진 이상 잡을게요
+OREPENA:1291	1점도 안 줄게요
+OREPENA:1292	다음 경기도 꼭 이겨요
+OREPENA:1293	홈런 칠게요
+OREPENA:1294	홈런 2개 이상 칠게요
+OREPENA:1295	전 타석 홈런 칠게요
+OREPENA:1296	어!? 전 타석 홈런?
+OREPENA:1297	(무리인 게 뻔하잖아...)
+OREPENA:1298	알았어, 힘내.
+OREPENA:1299	정말!?
+OREPENA:1300	기대할게! 아니, 약속이야!
+OREPENA:1302	아, 그 정도 각오로 임하겠다는
+OREPENA:1303	말씀이시죠.
+OREPENA:1304	그럼 힘내세요
+OREPENA:1305	정말인가요?
+OREPENA:1306	기대할게요!
+OREPENA:1310	 선수...
+OREPENA:1311	대단한 활약이었어요.
+OREPENA:1312	윽, 시호잖아.
+OREPENA:1313	차인 몸이라 영 어색하다...
+OREPENA:1314	서로 삐걱거리면서
+OREPENA:1315	인터뷰를 마쳤다...
+OREPENA:1316	굉장해! 최고!
+OREPENA:1317	지난번에 「경기 이긴다」던
+OREPENA:1318	말대로 됐어!
+OREPENA:1319	지난번 「홈런 친다」는
+OREPENA:1320	약속, 기억해 줬던 걸까!
+OREPENA:1321	역시 큰소리칠 만하네!
+OREPENA:1322	지난번 「1점도 안 준다」는
+OREPENA:1323	당찬 말은 허세가 아니었어!
+OREPENA:1324	정말 대단해!
+OREPENA:1325	설마 홈런을 이렇게 치다니
+OREPENA:1326	...대단해!
+OREPENA:1327	정말 세이브를 올렸네!
+OREPENA:1328	약속을 기억해 준 걸까?
+OREPENA:1329	정말 삼진을 그렇게나 잡았네!
+OREPENA:1330	나와의 약속을 기억해 줬구나!
+OREPENA:1331	에에엣!? 그, 그럴 수가...
+OREPENA:1332	정말로 「전 타석 홈런」을
+OREPENA:1333	치다니...
+OREPENA:1334	이런 사람이...
+OREPENA:1335	시호가 호감을 느꼈다!
+OREPENA:1336	 선수에게 푹 빠지고 말았다.
+OREPENA:1337	뭐야...
+OREPENA:1338	지난번 「경기 이긴다」는 약속은
+OREPENA:1339	그냥 립서비스였구나.
+OREPENA:1341	약속은 말뿐이었네.
+OREPENA:1343	말을 했으면서...
+OREPENA:1344	역시 「홈런 2개 이상」은
+OREPENA:1345	무리였나 보네.
+OREPENA:1346	그보다 「홈런 2개 이상」처럼
+OREPENA:1347	묘하게 구체적인 약속은
+OREPENA:1348	처음부터 안 하면 될걸.
+OREPENA:1349	역시 세이브를 올리지는
+OREPENA:1350	못했나 보네.
+OREPENA:1351	세이브는 상황도 한정되니까
+OREPENA:1352	그렇게 쉬운 게 아니지.
+OREPENA:1353	지난번의 「10삼진 이상」
+OREPENA:1354	약속은 무리였나 보네.
+OREPENA:1355	뭐, 이런 거지.
+OREPENA:1356	전 타석 홈런」이라고 했던 건
+OREPENA:1357	역시 립서비스였던 거네.
+OREPENA:1358	생각해 보면 뻔한 건데.
+OREPENA:1359	그래도 조금은 기대했던 내가
+OREPENA:1360	바보 같아.
+OREPENA:1361	남쪽섬
+OREPENA:1362	까지 몇 시간 더...
+OREPENA:1363	기내식을 먹고 편히 쉬고 있는데
+OREPENA:1364	객실 승무원이 음료를 뭘로 할지
+OREPENA:1365	물어 왔다.
+OREPENA:1366	음료는 뭘로 하시겠습니까?
+OREPENA:1367	커피 부탁합니다」
+OREPENA:1368	샴페인 부탁합니다」
+OREPENA:1369	그럼 커피 부탁합니다.
+OREPENA:1370	네, 알겠습니다.
+OREPENA:1371	음료를 받으면서 가볍게 대화를
+OREPENA:1372	했다.
+OREPENA:1373	좋으시겠어요, 다 함께 우승 여행.
+OREPENA:1374	내년도 우승해 파워항공을
+OREPENA:1375	꼭 이용해 주세요
+OREPENA:1376	그럼.
+OREPENA:1377	만났다!
+OREPENA:1380	그럼 샴페인 부탁합니다.
+OREPENA:1382	받은 샴페인을 쭉 들이켜고
+OREPENA:1383	알딸딸한 기분으로 승무원에게
+OREPENA:1384	말 걸었다
+OREPENA:1386	저는
+OREPENA:1387	 팬이에요.
+OREPENA:1388	그래서 이 비행을 기대하고
+OREPENA:1389	있었답니다
+OREPENA:1390	함께해서 영광이에요.
+OREPENA:1391	이후 취기도 도와 대화도 크게
+OREPENA:1392	무르익어 승무원의 연락처도
+OREPENA:1393	손에 넣었다!
+OREPENA:1394	다음 우승 여행 때 또 봬요.
+OREPENA:1395	의기투합했다!
+OREPENA:1399	잠시 후 속이 안 좋아졌다.
+OREPENA:1400	기압 탓인가, 나쁘게 취했다...
+OREPENA:1401	어머, 손님 왜 그러세요?
+OREPENA:1402	괜찮으세요?
+OREPENA:1403	갑자기 치밀어 올라서 허둥지둥
+OREPENA:1404	화장실로 뛰어갔다.
+OREPENA:1405	결국 그 뒤로도 속은 나아지지 않고
+OREPENA:1406	도착 때까지 축 늘어져 있었다.
+OREPENA:1407	없었다...
+OREPENA:1411	사유리가 음료를 가져왔다.
+OREPENA:1412	우승 축하해요,
+OREPENA:1413	 씨!
+OREPENA:1414	음료 뭘로 하실래요?
+OREPENA:1417	그럼 커피로.
+OREPENA:1418	음료를 받으면서 가볍게 근황을
+OREPENA:1419	나누었다.
+OREPENA:1420	그럼 샴페인으로.
+OREPENA:1421	네, 축하해요~!
+OREPENA:1422	받은 샴페인을 쭉 들이켜고
+OREPENA:1423	사유리에게 축하받았다.
+OREPENA:1427	 씨,
+OREPENA:1428	괜찮아?
+OREPENA:1431	동료가 한 선술집을 소개해
+OREPENA:1432	주었다.
+OREPENA:1433	선술집이라지만 요정에 가까운 외관이
+OREPENA:1434	다.
+OREPENA:1435	왠지 신비한 분위기.
+OREPENA:1436	어서 오세요~.
+OREPENA:1437	어머, 신인
+OREPENA:1439	네? 어떻게 아냐고요?
+OREPENA:1440	고장 구단인걸요.
+OREPENA:1441	잘 알고 있답니다.
+OREPENA:1442	벌써 1군이시군요.
+OREPENA:1443	응원하고 있으니까
+OREPENA:1444	힘내세요!
+OREPENA:1445	어서 1군에 오르시길
+OREPENA:1446	응원할게요.
+OREPENA:1447	힘내세요!
+OREPENA:1448	혹시,
+OREPENA:1450	 선수세요?
+OREPENA:1451	저희 가게에 야구 선수분들이
+OREPENA:1452	자주 오신답니다.
+OREPENA:1453	원정 오실 때는 꼭 저희 가게를
+OREPENA:1454	찾아 주세요.
+OREPENA:1455	어머!
+OREPENA:1460	오늘 경기 이기셨네요!
+OREPENA:1461	앞으로도 응원할게요!
+OREPENA:1462	힘내세요!
+OREPENA:1463	어서 1군에 올라가 활약해 주세
+OREPENA:1464	요!
+OREPENA:1465	응원하고 있어요.
+OREPENA:1466	어머,
+OREPENA:1467	선수?
+OREPENA:1468	잘 알고 있죠?
+OREPENA:1469	이래 봬도 야구는 자주 보고
+OREPENA:1470	있어요.
+OREPENA:1471	고장이 여기라 카프 팬이긴
+OREPENA:1472	하지만,
+OREPENA:1473	선수는
+OREPENA:1474	특별히 응원할게요!
+OREPENA:1475	고장이 여기라 호크스 팬이긴
+OREPENA:1476	하지만...
+OREPENA:1477	근데
+OREPENA:1483	아키
+OREPENA:1485	소개받으려다 얘기 흐름상
+OREPENA:1486	내가 가게를 소개하게 되었다.
+OREPENA:1489	와 주셨군요.
+OREPENA:1490	편히 쉬다 가세요.
+OREPENA:1491	수고 많으셨어요오.
+OREPENA:1492	방송 녹화 후 아이돌 미카가
+OREPENA:1493	말을 걸어와 주었다!
+OREPENA:1494	 씨 얘기 정말
+OREPENA:1495	재밌었어요!
+OREPENA:1496	미카, 감동했어요.
+OREPENA:1497	 씨는 토크
+OREPENA:1498	참 잘하시네요오!
+OREPENA:1499	미카도 본받아야지!
+OREPENA:1500	 씨, 긴장하셨어요?
+OREPENA:1501	어쩔 수 없죠오!
+OREPENA:1502	본업은 야구니까요!
+OREPENA:1503	토크가 전혀 재미없어도
+OREPENA:1504	괜찮아요!
+OREPENA:1505	 씨, 다 맞히다니
+OREPENA:1506	대단하시잖아요오!
+OREPENA:1507	역시 프로야구 선수네요.
+OREPENA:1508	미카 감탄했어요!
+OREPENA:1509	 씨, 꽤 괜찮게
+OREPENA:1510	대답하시던데요.
+OREPENA:1511	프로야구 선수면 그 정도는
+OREPENA:1512	상식인가요?
+OREPENA:1513	 씨, 꽤 많이
+OREPENA:1514	틀리셨네요
+OREPENA:1515	아, 혹시 기록 같은 건 관심
+OREPENA:1516	없으세요?
+OREPENA:1517	 씨는 정말 프로야구
+OREPENA:1518	선수 맞으세요오?
+OREPENA:1519	못난 꼴을 보이고 말았나?
+OREPENA:1520	잠깐 동안 이런저런 이야기를
+OREPENA:1521	했다.

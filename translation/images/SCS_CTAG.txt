@@ -1,0 +1,10 @@
+2bfc0|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=42;w=3;X=234;x=234;y=-9;t=-16}초인 근력 트레이닝
+2c000|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=270;x=270}철벽 수비
+2c040|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=270;x=270}궁극의 타격
+2c080|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=270;x=270}신속의 투구
+2c0d0|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=340;x=340}위타천의 주루
+2c110|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=270;x=270}불굴의 정신
+2c150|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=340;x=340}용호풍혈의 제구
+2c190|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=330;x=330}환몽의 변화구
+2c1d0|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=48;w=3;X=330;x=330;t=-8}무한 달리기
+2c210|{b=-;f=ffffff-b0f0f4-40e0e8;o=3c44803;o=ffffff4;h=42;w=3;X=352;x=352;y=-8}레이저빔 원거리 송구

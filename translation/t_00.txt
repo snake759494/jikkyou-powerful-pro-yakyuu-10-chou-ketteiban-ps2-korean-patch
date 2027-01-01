@@ -1,0 +1,1124 @@
+AREKORE:7	-
+AREKORE:8	-
+AREKORE:89	타자에게 속삭여 현혹
+AREKORE:90	속삭임을 들으면 되레 기세를 탐
+AREKORE:91	직구 회전축이 타자를 향해 나아가 타자 앞에서 뻗는다
+AREKORE:122	직구가 이따금 슈트 방향으로 휘어 버림
+AREKORE:140	아이카와
+AREKORE:1825	경기에서 쓰는 선수 중에서
+AREKORE:1826	음성을 고릅니다.
+AREKORE:1827	읽는 법을 직접 입력합니다.
+AREKORE:1828	(최대 6글자까지)
+AREKORE:1829	초기 설정으로 되돌립니다.
+AREKORE:1830	찾는 선수의 머리글자를
+AREKORE:1831	선택해 주세요.
+AREKORE:1832	팀 마크가 붙은 선수는
+AREKORE:1833	경기 중 응원이 나옵니다.
+ARE_SUB:18	만든 선수의 성적을
+ARE_SUB:19	설정할 수 있습니다.
+ARE_SUB:20	이 설정으로 정합니다.
+ARE_SUB:21	알맞게 자동으로 계산합니다.
+ARE_SUB:22	하나씩 직접 설정합니다.
+ARE_SUB:24	성적 설정을 지웁니다.
+ARRANGE:0	-
+ARRANGE:1	설정을 되돌립니다
+ARRANGE:27	-
+CAMP:7	-
+CAMP:14	-
+CAMP:15	-
+CAMP:17	-
+CAMP:18	-
+CAMP:30	-
+DRAFT:7	출신을 고릅니다.
+DRAFT:8	수비 위치를 고릅니다.
+DRAFT:9	쓰는 손을 고릅니다.
+DRAFT:10	타입을 고릅니다.
+DRAFT:11	확인합니다.
+GAMEPLAY:0	랜드퀴스트
+GAMEPLAY:1	화이트사이드
+GAMEPLAY:3	페르난데스
+GAMEPLAY:4	뽀글이카리
+GAMEPLAY:5	야구마스크
+GAMEPLAY:20	시렉스
+GAMEPLAY:21	서패스
+GAMEPLAY:24	사구에 의한/부상 치료 중
+GAMEPLAY:27	강습 타구에 의한/부상 치료 중
+GAMEPLAY:28	슬라이딩에 의한/부상 치료 중
+GAMEPLAY:29	헤드 슬라이딩에 의한/부상 치료 중
+GAMEPLAY:31	펜스충돌에 의한/부상 치료 중
+GAMEPLAY:32	다이빙 캐치에 의한/부상 치료 중
+GAMEPLAY:34	앞서가는
+GAMEPLAY:35	끝내기
+GAMEPLAY:40	-
+GAMEPLAY:54	시즌 도루
+GAMEPLAY:55	시즌 희생타
+GAMEPLAY:56	시즌 탈삼진
+GAMEPLAY:57	호 홈런달성!
+GAMEPLAY:58	루타달성!
+GAMEPLAY:59	도루달성!
+GAMEPLAY:60	타점달성!
+KOUKAI:0	아, 
+KOUKAI:1	 군.
+KOUKAI:2	자네는 내년 전력 구상에 없네.
+KOUKAI:3	뭐 한마디로 
+KOUKAI:4	전력외통보
+KOUKAI:5	라는 거지.
+KOUKAI:6	아쉽지만 정해진 일일세
+KOUKAI:7	딴 팀에서 야구를 할지, 은퇴할지는
+KOUKAI:8	자네 자유네.
+KOUKAI:9	그래도 타 구단의 제의가 없으면
+KOUKAI:10	은퇴할 수밖에 없지만...
+KOUKAI:11	우리도 최대한 도와주겠네.
+KOUKAI:12	이상.
+KOUKAI:13	수고했네.
+KOUKAI:14	[뚱뚱한 중역]
+KOUKAI:15	자, 그리 긴장하지 말고
+KOUKAI:16	편히 있게나.
+KOUKAI:17	아, 그래. 자네는 처음이었지.
+KOUKAI:18	그럼 사정 담당이 간단히 설명하지.
+KOUKAI:19	흠흠, 그럼...
+KOUKAI:20	이번 계약 갱신에서는 올해 성적을
+KOUKAI:21	바탕으로 내년 연봉을 제시합니다.
+KOUKAI:22	물론 성적에 따라서는 
+KOUKAI:23	해고
+KOUKAI:24	도 가능하니 양해해 주십시오.
+KOUKAI:25	여기서 성적이란 
+KOUKAI:26	1군 성적
+KOUKAI:27	을 말하니
+KOUKAI:28	 착각 마시기 바랍니다.
+KOUKAI:29	제시액에 납득하셨다면 계약서에
+KOUKAI:30	사인해 주시면 계약 갱신은 종료
+KOUKAI:31	됩니다.
+KOUKAI:32	어때!? 간단하지!
+KOUKAI:33	사인만 하면 돼, 사인!
+KOUKAI:34	혹 제시액에 의문이 있다면
+KOUKAI:36	골라 주셔도 괜찮습니다.
+KOUKAI:37	연습 추가나 전력 보강안이 있으시면
+KOUKAI:38	제안
+KOUKAI:39	해 주셔도 상관없습니다.
+KOUKAI:40	단!
+KOUKAI:41	 및 
+KOUKAI:42	은 횟수에 제한을
+KOUKAI:43	두겠습니다!
+KOUKAI:44	게다가 프로 선수로서 경험이 적을
+KOUKAI:45	동안은 제안해도 채택될 가능성이
+KOUKAI:46	낮을 겁니다.
+KOUKAI:47	뭐, 어쨌든 기분 좋게 
+KOUKAI:48	한방 사인
+KOUKAI:49	하면 일은 금방 끝난다는 거지.
+KOUKAI:50	또 세금 설명은 어떻게 할까요?
+KOUKAI:51	설명 부탁해요
+KOUKAI:52	몰라도 문제없습니다
+KOUKAI:53	흠흠,
+KOUKAI:54	좋습니다, 말씀드리지요.
+KOUKAI:55	내년 1월분부터 
+KOUKAI:56	세금
+KOUKAI:57	이 공제되게
+KOUKAI:58	됩니다.
+KOUKAI:59	받는 급료 자체가 이미 세금을
+KOUKAI:60	공제한 금액입니다.
+KOUKAI:61	그러니 딱히 신경 쓸 필요는
+KOUKAI:62	없습니다.
+KOUKAI:63	아, 하나 주의할 점이 있습니다.
+KOUKAI:64	바로 공제될 세금 액수입니다.
+KOUKAI:65	내년 세금은 올해 당신의 수입에
+KOUKAI:66	그 
+KOUKAI:67	세율
+KOUKAI:68	을 곱한 금액입니다.
+KOUKAI:69	뭐, 세율 계산은 복잡하니 자세히는
+KOUKAI:70	말하지 않겠지만...
+KOUKAI:71	수입이 많으면 많을수록 세금도 많이
+KOUKAI:72	낸다
+KOUKAI:73	는 걸 기억해 두십시오.
+KOUKAI:74	즉, 작년엔 대활약해 왕창 벌었는데
+KOUKAI:75	올해는 전혀 못 벌었을 경우...
+KOUKAI:76	수입보다 많은 세금이 빠질
+KOUKAI:77	 수도
+KOUKAI:78	 있으니 주의해 주십시오.
+KOUKAI:79	참, 세금 대상이 되는 건 연봉만이
+KOUKAI:80	아니랍니다.
+KOUKAI:81	광고출연료
+KOUKAI:83	인센티브 달성에 따른 
+KOUKAI:84	수입
+KOUKAI:85	에도 확실히 과세됩니다.
+KOUKAI:86	또, 
+KOUKAI:87	새 연봉은 내년 1월에
+KOUKAI:88	적용되니 착각 마시기 바랍니다.
+KOUKAI:89	이상으로 간단하나마 설명을 마치겠습니다.
+KOUKAI:90	그런가요.
+KOUKAI:91	아 참,
+KOUKAI:94	그럼 설명을 마치겠습니다.
+KOUKAI:95	그럼 시작해 볼까.
+KOUKAI:96	[중역]
+KOUKAI:97	에~,
+KOUKAI:98	 군…
+KOUKAI:99	...이었던가.
+KOUKAI:100	자네 내년 연봉 이거니까.
+KOUKAI:101	이봐 자네, 농담이겠지.
+KOUKAI:102	1년 차에 바로 협상이라…
+KOUKAI:103	뭐, 됐네...
+KOUKAI:104	무엇에 대해 묻고 싶나?
+KOUKAI:105	그럼 이것으로 끝내도록 하지.
+KOUKAI:106	사인 부탁하네.
+KOUKAI:107	그럼 사인해 주시겠습니까?
+KOUKAI:108	자, 사인해 주겠나?
+KOUKAI:109	음! 무엇이 궁금하십니까?
+KOUKAI:110	뭔가? 말해 보게나.
+KOUKAI:111	호오. 1년차가 구단에 제안할 게
+KOUKAI:112	있다니...
+KOUKAI:114	음. 내년에도 잘 부탁하네.
+KOUKAI:115	뭔가, 그만두겠나?
+KOUKAI:117	계약갱신이 끝났습니다.
+KOUKAI:118	오!
+KOUKAI:119	 군!
+KOUKAI:120	한방 사인이라니 기분 좋군!
+KOUKAI:121	앞으로도 계속 그렇게 부탁하네.
+KOUKAI:122	오오!
+KOUKAI:123	 군
+KOUKAI:124	올해 활약은 대단했네.
+KOUKAI:125	정말 훌륭하네!
+KOUKAI:127	올해는 눈부신 활약이었네.
+KOUKAI:128	어디,
+KOUKAI:130	음, 올해 아주 잘했네!
+KOUKAI:133	기대한 만큼 해 줬네.
+KOUKAI:134	든든하네.
+KOUKAI:136	음, 꽤 괜찮은 활약이었네.
+KOUKAI:139	음, 제 몫을 해 줬다고 보네.
+KOUKAI:140	어이,
+KOUKAI:141	 군
+KOUKAI:142	왜 그러나? 자네라면 더 활약해도
+KOUKAI:143	이상할 게 없는데.
+KOUKAI:144	어이
+KOUKAI:146	솔직히 더 활약해 주길 바랐네.
+KOUKAI:149	자네, 좀 더 분발해야겠어.
+KOUKAI:150	팀도 우승에 일본 제일까지 했네.
+KOUKAI:151	정말이지 고마운 일이네.
+KOUKAI:152	일본 제일은 이루지 못했지만
+KOUKAI:153	팀은 멋지게 우승.
+KOUKAI:154	고마운 일일세.
+KOUKAI:155	팀이 우승하지 못한 건 아쉽지만
+KOUKAI:156	뭐, 그도 할 수 없지.
+KOUKAI:157	하지만 팀은 B클래스...
+KOUKAI:158	내년에야말로 모두를 이끌어 팀을
+KOUKAI:159	우승으로 이끌어 주게!
+KOUKAI:160	하지만 팀은 꼴찌...
+KOUKAI:161	자네에겐 안됐지만 연봉 사정은
+KOUKAI:162	짜게 매길 수밖에 없네...
+KOUKAI:163	뭐, 팀은 멋지게 우승하고
+KOUKAI:164	일본 제일까지 됐으니 나로서는
+KOUKAI:165	아무 문제 없네만.
+KOUKAI:166	뭐, 팀은 일본 제일은 못 됐어도
+KOUKAI:167	멋지게 우승했네.
+KOUKAI:168	우승도 하지 못했고...
+KOUKAI:169	내년에야말로 자네가 팀을 이끌어 주게.
+KOUKAI:170	게다가 팀은 B클래스...
+KOUKAI:171	부탁해 
+KOUKAI:172	 군.
+KOUKAI:173	게다가 팀은 꼴찌...
+KOUKAI:174	당연히 연봉은 기대하지 말아
+KOUKAI:175	주게나.
+KOUKAI:176	...어흠, 중역님, 슬슬...
+KOUKAI:177	음! 그럼 본론으로 갈까.
+KOUKAI:180	자네 내년 연봉 이걸세.
+KOUKAI:181	특히
+KOUKAI:182	 등을 두루
+KOUKAI:183	사정에 반영했습니다.
+KOUKAI:186	...라는 걸세.
+KOUKAI:187	얼른 사인 부탁하네.
+KOUKAI:188	그럼 기분 좋게 사인 부탁하네.
+KOUKAI:189	참, 이 기록은 정말 엄청나군요!
+KOUKAI:190	최고의 평가를 해 드렸습니다.
+KOUKAI:191	네, 실책 0은 정말 훌륭합니다!
+KOUKAI:193	어? 그러고 보니...
+KOUKAI:194	실책이 적다는 점을 높이 평가하고
+KOUKAI:195	있었는데요.
+KOUKAI:196	-
+KOUKAI:197	이러니 실책이 적은 게 당연!!
+KOUKAI:198	다시 사정을 재검토하겠습니다.
+KOUKAI:199	앗! 깜빡...이크
+KOUKAI:200	(윽! 게다가 전경기 출장…)
+KOUKAI:201	이거 실례를.
+KOUKAI:202	사정이 조금 낮게 되어 있었네요.
+KOUKAI:203	다시 사정하겠습니다...
+KOUKAI:204	평가 못 합니다.
+KOUKAI:205	좀 더 결과를 내 주셔야지요.
+KOUKAI:206	타율을 논하는 건 규정타석을
+KOUKAI:207	채운 뒤에 해 주시겠습니까?
+KOUKAI:208	평가하려 해도 도루 자체를
+KOUKAI:209	별로 시도 안 하셨네요.
+KOUKAI:210	이건 사정 외입니다.
+KOUKAI:211	타율과 비교해도 딱히 특별할 건
+KOUKAI:212	없네요.
+KOUKAI:213	우선 규정타석을 채우는 걸 목표로
+KOUKAI:214	삼아 주시겠습니까?
+KOUKAI:215	분명 
+KOUKAI:216	 수치는 승수를 생각하면 좋군요.
+KOUKAI:217	사정에 포함했으니 안심하세요
+KOUKAI:218	아, 확실히 패배는 적군요...
+KOUKAI:219	(윽! 부, 분명 두 자릿수 승리에
+KOUKAI:220	이 정도 패배로 끝냈어...)
+KOUKAI:221	그렇군요, 다시 사정해 보겠습니다.
+KOUKAI:224	 아니 좀 너무 많이
+KOUKAI:225	 맞았네요.
+KOUKAI:226	뭐, 이미 감점했습니다만.
+KOUKAI:227	방어율을 논하는 건 규정이닝을
+KOUKAI:229	나무랄 데 없는 성적입니다!
+KOUKAI:230	당연히 사정에 포함했으니
+KOUKAI:231	안심하십시오.
+KOUKAI:232	승수를 좀 더 벌어 주지 않으면
+KOUKAI:233	승률이라 하셔도요.
+KOUKAI:234	평가하기 어렵네요.
+KOUKAI:235	최소 10회는 기록해 주세요.
+KOUKAI:237	최소 6SP는 기록해 주세요.
+KOUKAI:239	정말 대단해요, 인정!
+KOUKAI:240	하지만 이미 반영했습니다.
+KOUKAI:241	네,
+KOUKAI:242	대단합니다, 인정하죠.
+KOUKAI:244	-
+KOUKAI:245	같네요.
+KOUKAI:246	음~ 무엇을 의도하시는지 저로서는
+KOUKAI:247	좀...
+KOUKAI:248	서, 설마 내년에 권리를 써서 팀을
+KOUKAI:249	나가겠다는 건 아니시겠...
+KOUKAI:250	(곤란해! 그건 뼈아픈데...)
+KOUKAI:251	뭐, 그, 앞으로도 잘 부탁한다는
+KOUKAI:252	마음을 담아서...
+KOUKAI:253	아, FA권을 취득하셨었군요.
+KOUKAI:254	미처 몰랐네요.
+KOUKAI:255	어서어서, 사양 말고 행사하세요.
+KOUKAI:256	야구 선수로서 당연한 권리니까요.
+KOUKAI:257	죄송하지만 더 이상 요구에 응할
+KOUKAI:258	수는 없습니다.
+KOUKAI:259	-
+KOUKAI:260	일본 제일요?
+KOUKAI:261	확실히 그 점엔 저도 약합니다.
+KOUKAI:262	좋습니다!
+KOUKAI:263	일본 제일에 공헌해 주셨으니
+KOUKAI:264	특별 보너스입니다.
+KOUKAI:265	일본 제일? 좀 더 팀에 공헌하고
+KOUKAI:266	나서 말씀해 주시지요.
+KOUKAI:269	네? 일본 제일요?
+KOUKAI:270	내년에는 꼭 힘내 주세요.
+KOUKAI:271	덕분에 우승했습니다.
+KOUKAI:272	그렇군요...
+KOUKAI:273	사정을 좀 더 고려해도 좋겠네요.
+KOUKAI:274	우승? 음~ 유감이지만 제가 볼 때
+KOUKAI:275	당신이 팀에 충분히 공헌했다고는
+KOUKAI:276	생각되지 않네요.
+KOUKAI:279	우승... 못 하셨잖아요.
+KOUKAI:281	-
+KOUKAI:282	이건 사정을 다시 해야겠군요.
+KOUKAI:283	맞아요!
+KOUKAI:284	너무 많이 다쳐요!
+KOUKAI:285	감점하고 싶은 참이지만...
+KOUKAI:286	뭐, 이번엔 눈감아 드리죠.
+KOUKAI:287	맞다 맞다! 깜빡할 뻔했네요!
+KOUKAI:289	확실히 감점하도록 하겠습니다!
+KOUKAI:290	네?
+KOUKAI:291	제대로 사정했습니다.
+KOUKAI:292	부상에는 주의해 주세요.
+KOUKAI:293	딱히 두드러진 점은 없는데요?
+KOUKAI:294	뭐, 부상만은 조심해 주세요.
+KOUKAI:295	그럼 평가할 수 없지요.
+KOUKAI:296	 않았으니까요.
+KOUKAI:297	평가는 못 합니다.
+KOUKAI:298	 정도니까요.
+KOUKAI:300	좀 적네요.
+KOUKAI:302	음, 0이라는 건 훌륭합니다.
+KOUKAI:303	물론 사정에 포함했습니다.
+KOUKAI:304	걱정 마십시오.
+KOUKAI:305	 기록은 좋네요.
+KOUKAI:307	어떻게 좀 더 안 되겠습니까?
+KOUKAI:308	확실하게 감점 사정은 했습니다만.
+KOUKAI:309	좋지도 나쁘지도 않은 정도네요.
+KOUKAI:310	제로
+KOUKAI:311	로 하지요.
+KOUKAI:313	축하드립니다!
+KOUKAI:314	...그래서요?
+KOUKAI:315	왜 이러세요.
+KOUKAI:316	물론 사정에 포함했습니다.
+KOUKAI:317	타이틀 평가를 잊을 리가 없죠.
+KOUKAI:321	이건 감점 요소...
+KOUKAI:322	랄 정도는 아니군요.
+KOUKAI:323	뭐, 서비스예요. 서비스!
+KOUKAI:324	(아차! 감점하는 걸 잊었다.)
+KOUKAI:325	이런이런, 이건 감점 요소군요.
+KOUKAI:326	이야~ 깜빡 잊을 뻔했습니다.
+KOUKAI:327	오른 금액에서 공제하도록
+KOUKAI:328	하겠습니다.
+KOUKAI:329	이야~ 지적해 주셔서 감사합니다!
+KOUKAI:330	아아아악!! ...어이쿠.
+KOUKAI:331	무, 물론 사정에 포함했습니다.
+KOUKAI:332	근데 제가 보기엔 평가가 좀 낮았나
+KOUKAI:333	싶은 생각이 들어서 말이죠...
+KOUKAI:334	좀 재사정해도 좋겠다~ 싶네요.
+KOUKAI:335	-
+KOUKAI:336	쳇! 아니, 실례!
+KOUKAI:337	사정을 재검토하죠.
+KOUKAI:338	-
+KOUKAI:339	-
+KOUKAI:340	...알겠습니다...
+KOUKAI:342	팀 내 최악이지 않습니까!
+KOUKAI:343	이건 좋지 않군요.
+KOUKAI:344	사정을 다시 하겠습니다.
+KOUKAI:346	무려 리그 최악이지 않습니까!
+KOUKAI:347	이건 안 되죠!
+KOUKAI:348	리그 최하위라니 안 될 말이죠!
+KOUKAI:350	출장을 해 주셔야지요.
+KOUKAI:351	따내지 못했지요?
+KOUKAI:352	무슨 말씀을 하시는 겁니까?
+KOUKAI:353	왜 그러시죠? 내년 목표인가요?
+KOUKAI:354	뭐, 열심히 해 보세요.
+KOUKAI:355	음! 잠깐만 기다리세요!
+KOUKAI:356	홈런을 노리느라... 그랬다는 건
+KOUKAI:357	이해하나 삼진
+KOUKAI:358	 너무 많잖습니까?
+KOUKAI:361	확실히 도루
+KOUKAI:362	확실성을 더 높여 주세요.
+KOUKAI:365	확실히 삼진
+KOUKAI:366	병살보단 삼진이 차라리 낫다
+KOUKAI:367	지만요.
+KOUKAI:370	경기 수는 그렇다 쳐도 수비율이
+KOUKAI:371	 수준이죠.
+KOUKAI:372	수비 면도 좀 더 중시해 주세요.
+KOUKAI:374	타율이라면...
+KOUKAI:375	당신 득점권 타율
+KOUKAI:377	아, 승수 하니 생각났는데
+KOUKAI:378	당신의 패전수
+KOUKAI:379	를 잊었네요.
+KOUKAI:380	감점하도록 하겠습니다.
+KOUKAI:381	아 참, 승률은 그렇다 쳐도
+KOUKAI:382	어찌 보면 승리는 운, 아니 야수들
+KOUKAI:383	덕분인 거 아닙니까?
+KOUKAI:384	사정을 재검토하겠습니다.
+KOUKAI:385	미안하지만 더 도입할 연습은 없네.
+KOUKAI:386	어떤 연습을 추가하고 싶나?
+KOUKAI:389	-
+KOUKAI:390	참견하다니!
+KOUKAI:391	착각하면 곤란하네, 자네!
+KOUKAI:392	자네, 코치 인사에까지 참견하는 건
+KOUKAI:393	어떨까 싶네만.
+KOUKAI:394	자기 입장이란 걸 생각해 주게.
+KOUKAI:395	타격 코치 변경...
+KOUKAI:396	음 다름 아닌 
+KOUKAI:397	 군
+KOUKAI:398	 부탁이니 들어는 두겠네만...
+KOUKAI:399	어떤 코치를 바라는가?
+KOUKAI:400	기초를 착실히 키워 주는 코치
+KOUKAI:401	파워를 중시하는 코치
+KOUKAI:402	미트나 잔기술을 중시하는 코치
+KOUKAI:403	좋아, 알겠네.
+KOUKAI:405	로군.
+KOUKAI:406	파워를 중시하는 코치로군.
+KOUKAI:409	뭐, 기대하지 말고 기다려 주게.
+KOUKAI:413	투수 코치 변경?
+KOUKAI:417	투수 코치 변경이라...
+KOUKAI:423	속구파 코치
+KOUKAI:424	변화구 중시형 코치
+KOUKAI:428	속구파 코치로군.
+KOUKAI:432	-
+KOUKAI:438	수비주루 코치 변경...
+KOUKAI:443	수비를 중시하는 코치
+KOUKAI:444	주루를 중시하는 코치
+KOUKAI:445	포수 육성에 능한 코치
+KOUKAI:447	수비를 중시하는 코치로군.
+KOUKAI:448	주루를 중시하는 코치로군.
+KOUKAI:449	포수 육성에 능한 코치로군.
+KOUKAI:451	푸하하. 1년 차 자네에게 보강을
+KOUKAI:452	걱정받을 줄이야...
+KOUKAI:453	마음만 받아 두겠네.
+KOUKAI:454	호, 새 외국인 보강...
+KOUKAI:455	음, 
+KOUKAI:457	 의견도 듣고 싶군.
+KOUKAI:458	어떤 외국인이 좋겠나?
+KOUKAI:459	무조건 파워! 클린업 보강!
+KOUKAI:460	역시 본격파! 선발진 보강!
+KOUKAI:461	역시 수호신! 뒷문 보강!
+KOUKAI:462	음! 나도 그리 생각했네!
+KOUKAI:463	역시 새 외국인은 파워지, 파워.
+KOUKAI:464	역시 선발 기둥은 필요해!
+KOUKAI:465	역시 마무리는 필요해!
+KOUKAI:466	좋아, 알겠네!
+KOUKAI:467	데려올지는 모르겠지만 손은 써 두겠네.
+KOUKAI:469	이봐, 1년 차에 트레이드는
+KOUKAI:470	안 될 말이네.
+KOUKAI:471	자신을 잃었는지, 우리가 그리
+KOUKAI:472	싫은지는 모르겠지만...
+KOUKAI:473	뭐, 앞으로 1년은 참아
+KOUKAI:474	주게나
+KOUKAI:475	뭐!? 왜 그러나!?
+KOUKAI:476	으음,
+KOUKAI:477	 군은
+KOUKAI:478	눈여겨보고 있었는데 말이지...
+KOUKAI:479	본인이 원한다면 할 수 없지...
+KOUKAI:480	그런 방향으로 진행해 두겠네.
+KOUKAI:481	단, 이적 팀은 보장 못 하네.
+KOUKAI:482	또, 꼭 트레이드가 성사된다는 법은
+KOUKAI:483	없으니, 그리 알고 있게.
+KOUKAI:484	좋아! 알겠네!
+KOUKAI:485	바로 손써 두겠네.
+KOUKAI:486	꼭 트레이드가 성사될지는 모르지만
+KOUKAI:487	힘닿는 데까지 해 보겠네.
+KOUKAI:488	이거 참, 서운해지겠군.
+KOUKAI:489	...그런가.
+KOUKAI:490	가능하면 우리 팀에서 뛰어 줬으면
+KOUKAI:491	했네만, 정했다면야...
+KOUKAI:496	이봐, 자넨 지금 2군일세.
+KOUKAI:497	조금은 사양해 주게.
+KOUKAI:498	호, 등번호라.
+KOUKAI:499	번호 나름이지만...
+KOUKAI:500	몇 번을 원하나?
+KOUKAI:501	번이라...
+KOUKAI:502	음, 뭐 괜찮겠지.
+KOUKAI:503	그럼 그 번호로 심기일전해서 힘내
+KOUKAI:505	안 돼! 더 활약한 뒤에 말하게.
+KOUKAI:506	호오,
+KOUKAI:507	좋겠지.
+KOUKAI:508	그럼 그 번호로 초심을 찾아 힘내
+KOUKAI:510	이봐,
+KOUKAI:511	그건 무리네.
+KOUKAI:512	번이라면 분명...
+KOUKAI:513	하지만 뭐,
+KOUKAI:514	자네가 더 어울릴지도 모르겠군.
+KOUKAI:515	좋아,
+KOUKAI:516	 군에겐 말해 두지!
+KOUKAI:517	내가 보기엔 자네는 아직 일러.
+KOUKAI:518	번은 포기해 주게.
+KOUKAI:519	번? 지금 자네 번호 아닌가.
+KOUKAI:520	걱정 말게, 빼앗지는 않을 테니.
+KOUKAI:521	1번에서 10번쯤은 야수에게
+KOUKAI:522	어울린다고 개인적으로 생각하네.
+KOUKAI:523	미안하지만 사양해 주게.
+KOUKAI:524	11번에서 20번쯤은 투수에게
+KOUKAI:527	웨이트 트레이닝...
+KOUKAI:528	아아, 그거군!
+KOUKAI:529	무거운 걸 철컥철컥하는 거!
+KOUKAI:530	그걸로 홈런을 양산하는 거군!
+KOUKAI:531	좋아, 도입하도록 하지.
+KOUKAI:532	웨이트 트레이닝
+KOUKAI:533	 추가됐습니다!
+KOUKAI:534	특타? 그런 건 알아서 하면 될 일
+KOUKAI:535	같은데 말이야.
+KOUKAI:536	아, 코치를 붙인 특타 말인가.
+KOUKAI:538	코치에게 전해 두겠네.
+KOUKAI:539	특타
+KOUKAI:541	특훈? 아아~ 코치가 철저히 지도
+KOUKAI:542	해 주는 그거군.
+KOUKAI:544	코치에게 전해 두지.
+KOUKAI:545	특훈
+KOUKAI:547	메디신 볼? 그게 뭔가?
+KOUKAI:548	크고…무거워?
+KOUKAI:549	뭐, 잘 모르겠지만 좋겠지.
+KOUKAI:550	구입해 두지.
+KOUKAI:551	메디신 볼
+KOUKAI:553	튜브 트레이닝?
+KOUKAI:554	튜브를 구입하면 되는 건가?
+KOUKAI:555	쉬운 일이네.
+KOUKAI:557	튜브 트레이닝
+KOUKAI:560	 군인가
+KOUKAI:561	FA권을 행사한 모양이군...
+KOUKAI:562	우리는 일단 자네의 내년 연봉을
+KOUKAI:563	준비해 뒀네.
+KOUKAI:564	마음이 바뀌면 돌아와 주게.
+MAIN_PRG:4	개성 넘치는 구단이 가득. 너의 구단에 페넌트를!
+MAIN_PRG:5	여기서 땀을 잔뜩 흘려 친구들과 차이를 벌리자~!
+MAIN_PRG:6	너만의 팀을 만들 수 있어. 친구에게 지지 마!
+MAIN_PRG:7	드디어 너도 프로야구 선수! 즐거운 야구 라이프를 보내자!
+MAIN_PRG:8	그 전설의 선수와 대결할 수 있다! 몇 명을 꺾을지 도전!!
+MAIN_PRG:9	날려라 날려라 홈런! 마음껏 쳐 대라!!
+MAIN_PRG:11	비밀번호와 장내 방송 등 여러 데이터를 관리해.
+MAIN_PRG:13	과거의 기억이 되살아난다! 그 감동을 네 손으로!!
+MAIN_PRG:14	중계, 심판, 장내 아나운서 등 사운드 설정을 변경해
+MAIN_PRG:15	투수가 던진 공에 미트 커서
+MAIN_PRG:19	강타」로 변경. 맞히기는
+MAIN_PRG:21	버튼을 누르면 번트가
+MAIN_PRG:37	된다!
+MAIN_PRG:38	버튼과 ○버튼을 쓰면
+MAIN_PRG:53	버튼으로 다이빙 캐치를
+MAIN_PRG:56	버튼을 누르면 점핑
+MAIN_PRG:61	B타입」인 사람은 방향키
+MAIN_PRG:75	버튼으로 외야 위치를
+MAIN_PRG:83	주니치
+MAIN_PRG:89	더미
+MAIN_PRG:92	파워풀즈
+MAIN_PRG:93	카이저스
+MAIN_PRG:94	양키즈
+MAIN_PRG:95	캣핸즈
+MAIN_PRG:96	레드에인절스
+MAIN_PRG:97	옐로이글스
+MAIN_PRG:98	블루치킨즈
+MAIN_PRG:99	석세스 올스타
+MAIN_PRG:107	올 센트럴
+MAIN_PRG:108	올 퍼시픽
+NAMEIN:4	-
+NEWS_DIS:0	-
+NEWS_DIS:45	시즌
+NEWS_DIS:47	홈런
+NEWS_DIS:48	아치
+NEWS_DIS:49	적시타
+NEWS_DIS:50	생일
+NEWS_DIS:51	세이브
+NEWS_DIS:52	프로
+NEWS_DIS:53	투수
+NEWS_DIS:54	에이스
+NEWS_DIS:55	승리
+NEWS_DIS:56	투런
+NEWS_DIS:57	스리런
+NEWS_DIS:58	쾅
+NEWS_DIS:59	깡
+NEWS_DIS:65	올퍼
+NEWS_DIS:66	먹다
+NEWS_DIS:67	먹다
+NEWS_DIS:68	허용
+NEWS_DIS:69	훌륭해
+NEWS_DIS:70	기쁜
+NEWS_DIS:71	해냈다
+NEWS_DIS:72	나이스
+NEWS_DIS:73	펀치
+NEWS_DIS:74	제압
+NEWS_DIS:75	제압
+NEWS_DIS:76	리그
+NEWS_DIS:77	1등
+NEWS_DIS:78	1등선착
+NEWS_DIS:79	벌써
+NEWS_DIS:80	이미
+NEWS_DIS:81	저런
+NEWS_DIS:82	계투
+NEWS_DIS:83	못버텨
+NEWS_DIS:84	넘었다
+NEWS_DIS:85	마침내 추월
+NEWS_DIS:86	나란히섰다
+NEWS_DIS:87	마침내 동률
+NEWS_DIS:88	보였다
+NEWS_DIS:89	노린다
+NEWS_DIS:90	노려라
+NEWS_DIS:91	데뷔
+NEWS_DIS:92	쓰린
+NEWS_DIS:93	분한
+NEWS_DIS:94	분하다
+NEWS_DIS:95	마운드
+NEWS_DIS:96	사이클
+NEWS_DIS:97	선두타자 장내 홈런
+NEWS_DIS:98	선두타자 그라운드 홈런
+NEWS_DIS:99	사이클링히트
+NEWS_DIS:100	끝냈다
+NEWS_DIS:101	관록 한방
+NEWS_DIS:102	쾅~
+NEWS_DIS:103	콰앙~
+NEWS_DIS:104	까앙~
+NEWS_DIS:105	깡~
+NEWS_DIS:106	포물선으로
+NEWS_DIS:107	안돼안돼
+NEWS_DIS:108	안된다
+NEWS_DIS:109	빈타
+NEWS_DIS:110	질주
+NEWS_DIS:111	지쳤다
+NEWS_DIS:112	퍼펙트
+NEWS_DIS:113	노히트 노런
+NEWS_DIS:114	가볍게
+NEWS_DIS:115	끊다
+NEWS_DIS:116	심하다
+NEWS_DIS:117	불바다
+NEWS_DIS:118	박살
+NEWS_DIS:119	난타
+NEWS_DIS:120	너덜너덜
+NEWS_DIS:121	한심하다
+NEWS_DIS:122	너무 심해
+NEWS_DIS:123	못 써
+NEWS_DIS:124	안 돼
+NEWS_DIS:125	안 돼
+NEWS_DIS:126	안 됩니더
+NEWS_DIS:127	갑자기
+NEWS_DIS:128	완투 보람없이
+NEWS_DIS:129	역투 허사
+NEWS_DIS:130	헛된 역투
+NEWS_DIS:131	헛된 완투
+NEWS_DIS:132	완투 허사
+NEWS_DIS:133	완투했지만
+NEWS_DIS:134	슬픈 완투
+NEWS_DIS:135	나왔다
+NEWS_DIS:136	기다렸다
+NEWS_DIS:137	한자리
+NEWS_DIS:138	마침내
+NEWS_DIS:139	아~
+NEWS_DIS:140	첫 1승
+NEWS_DIS:141	우선 1승
+NEWS_DIS:142	단숨에 가
+NEWS_DIS:143	된다
+NEWS_DIS:144	된다!
+NEWS_DIS:145	힘들다
+NEWS_DIS:146	괴롭다
+NEWS_DIS:147	큰일
+NEWS_DIS:148	아파
+NEWS_DIS:149	아프다
+NEWS_DIS:150	웃음 만발
+NEWS_DIS:151	오늘 결판
+NEWS_DIS:152	격 달라
+NEWS_DIS:153	잡았다
+NEWS_DIS:155	오늘밤 끝
+NEWS_DIS:156	우승 눈앞
+NEWS_DIS:157	격차
+NEWS_DIS:158	챙겼다
+NEWS_DIS:159	쉬어간다
+NEWS_DIS:160	내일 결판
+NEWS_DIS:161	오늘밤은
+NEWS_DIS:162	오늘만은
+NEWS_DIS:163	내일만은
+NEWS_DIS:164	동률 만들기
+NEWS_DIS:165	팽팽한 접전
+NEWS_DIS:166	동률 복귀
+NEWS_DIS:167	기세 있다
+NEWS_DIS:168	다시 시작
+NEWS_DIS:169	몰아붙여라
+NEWS_DIS:171	내일
+NEWS_DIS:172	오늘
+NEWS_DIS:173	승리
+NEWS_DIS:174	벼랑 끝
+NEWS_DIS:175	이젠 벼랑
+NEWS_DIS:176	질수 없다
+NEWS_DIS:177	못 진다
+NEWS_DIS:178	전승뿐
+NEWS_DIS:179	배짱으로
+NEWS_DIS:180	승리뿐이다
+NEWS_DIS:181	포기 없다
+NEWS_DIS:182	뒤 없다
+NEWS_DIS:183	V멀어져
+NEWS_DIS:184	멀어진V
+NEWS_DIS:185	근성 보여
+NEWS_DIS:186	내일도 승
+NEWS_DIS:187	오늘도 승
+NEWS_DIS:188	밤에도 승
+NEWS_DIS:189	이제부터다
+NEWS_DIS:190	역전 믿고
+NEWS_DIS:191	겨우 1승
+NEWS_DIS:192	용서못해
+NEWS_DIS:193	못 줘
+NEWS_DIS:194	희망 잇다
+NEWS_DIS:195	근성 보임
+NEWS_DIS:196	꿈 잇다
+NEWS_DIS:197	최강군단
+NEWS_DIS:198	기적
+NEWS_DIS:199	V놓쳐
+NEWS_DIS:200	아깝다 V
+NEWS_DIS:201	놓쳐
+NEWS_DIS:202	달아나
+NEWS_DIS:203	무산
+NEWS_DIS:204	내년엔 V
+NEWS_DIS:205	일본시리즈
+NEWS_DIS:206	시리즈
+NEWS_DIS:207	설마
+NEWS_DIS:208	축하해요
+NEWS_DIS:209	스윕
+NEWS_DIS:210	안 진다
+NEWS_DIS:211	해냈네
+NEWS_DIS:212	해냈다
+NEWS_DIS:213	가하하
+NEWS_DIS:214	좋아
+NEWS_DIS:215	돌진
+NEWS_DIS:216	무적
+NEWS_DIS:217	기세등등
+NEWS_DIS:218	웃음꽃 펴
+NEWS_DIS:219	월등하다
+NEWS_DIS:220	강해
+NEWS_DIS:221	질 리가 없다
+NEWS_DIS:222	승승장구
+NEWS_DIS:223	강하다
+NEWS_DIS:224	상대 안돼
+NEWS_DIS:225	너무강해
+NEWS_DIS:226	초강력
+NEWS_DIS:227	아아
+NEWS_DIS:228	맥없이
+NEWS_DIS:229	허탈
+NEWS_DIS:230	털썩
+NEWS_DIS:231	속수무책
+NEWS_DIS:232	어디까지 가
+NEWS_DIS:233	앞이 캄캄
+NEWS_DIS:234	왜 이래
+NEWS_DIS:235	못 멈춰
+NEWS_DIS:236	못 이겨
+NEWS_DIS:237	안 멈춰
+NEWS_DIS:238	계속 지고
+NEWS_DIS:239	틀렸다~
+NEWS_DIS:240	슬프다
+NEWS_DIS:241	연전연패
+NEWS_DIS:242	탈출불가
+NEWS_DIS:243	탈출불가
+NEWS_DIS:244	패배연속
+NEWS_DIS:245	못 나가
+NEWS_DIS:246	못 나가
+NEWS_DIS:247	어둠 속
+NEWS_DIS:248	깊은어둠
+NEWS_DIS:249	꿈이면 깨라
+NEWS_DIS:250	지쳐 비김
+NEWS_DIS:251	결판 못내
+NEWS_DIS:252	승부 못내
+NEWS_DIS:253	아 지쳤다
+NEWS_DIS:254	지쳤다~
+NEWS_DIS:255	무승부
+NEWS_DIS:256	무승부
+NEWS_DIS:257	한방 부족
+NEWS_DIS:258	한방 없이
+NEWS_DIS:259	끝까지 0행진
+NEWS_DIS:260	끝까지 0
+NEWS_DIS:261	내내 0
+NEWS_DIS:262	계속 0행진
+NEWS_DIS:263	0투성이
+NEWS_DIS:264	0 계속
+NEWS_DIS:265	따라잡히다
+NEWS_DIS:266	설마 비김
+NEWS_DIS:267	승리 급변
+NEWS_DIS:268	이길 판이
+NEWS_DIS:269	비겨 털썩
+NEWS_DIS:270	비겨 아연
+NEWS_DIS:271	통한의 무
+NEWS_DIS:272	왜 못이겨
+NEWS_DIS:273	따라붙다
+NEWS_DIS:274	따라붙었다
+NEWS_DIS:275	싱글벙글
+NEWS_DIS:276	히죽히죽
+NEWS_DIS:277	기관총 작렬
+NEWS_DIS:278	기관총 난타
+NEWS_DIS:279	계투 통했다
+NEWS_DIS:280	계투 적중
+NEWS_DIS:281	해냈다
+NEWS_DIS:282	대활약
+NEWS_DIS:283	해냈다!
+NEWS_DIS:284	해냈어!
+NEWS_DIS:285	맹렬 빅뱅
+NEWS_DIS:286	마린 폭발
+NEWS_DIS:287	화끈한 폭발
+NEWS_DIS:288	해치웠다
+NEWS_DIS:289	계투 실패~
+NEWS_DIS:290	용 잡았다
+NEWS_DIS:291	제비를 꿀꺽
+NEWS_DIS:292	제비를 냠냠
+NEWS_DIS:293	제비를 덥석
+NEWS_DIS:294	제비 요리
+NEWS_DIS:295	액땜
+NEWS_DIS:296	야쿠르트 원샷
+NEWS_DIS:297	야쿠르트를 냠냠
+NEWS_DIS:298	액막이
+NEWS_DIS:299	잉어 꿀꺽
+NEWS_DIS:300	잉어를 냠냠
+NEWS_DIS:301	잉어요리
+NEWS_DIS:302	잉어 덥석
+NEWS_DIS:303	잉어 철은 이제 끝
+NEWS_DIS:304	잉어 날름
+NEWS_DIS:305	잉어
+NEWS_DIS:306	호랑이포획
+NEWS_DIS:307	호랑이냠냠
+NEWS_DIS:308	호랑이덥석
+NEWS_DIS:309	범 사냥
+NEWS_DIS:310	매 사냥
+NEWS_DIS:311	매
+NEWS_DIS:312	사자사냥
+NEWS_DIS:313	햄을 꿀꺽
+NEWS_DIS:314	햄을 냠냠
+NEWS_DIS:315	햄을 덥석
+NEWS_DIS:316	햄을 요리
+NEWS_DIS:317	햄 날름
+NEWS_DIS:318	햄 한입
+NEWS_DIS:319	햄 덥석
+NEWS_DIS:320	햄 꿀꺽
+NEWS_DIS:321	햄 와작
+NEWS_DIS:322	당했다
+NEWS_DIS:323	잉어에 먹혔다
+NEWS_DIS:324	범에 먹혔다
+NEWS_DIS:325	매에 먹혔다
+NEWS_DIS:326	파도에 먹힘
+NEWS_DIS:327	맹우에 먹히다
+NEWS_DIS:328	합니다
+NEWS_DIS:329	헹가래 꿈아이다
+NEWS_DIS:330	글러먹었다
+NEWS_DIS:331	허리 삐끗
+NEWS_DIS:332	류머티즘
+NEWS_DIS:338	-
+NEWS_DIS:340	전국 파워스포를 볼 수 있습니다
+NEWS_DIS:341	파워스포
+NEWS_DIS:342	나니와파워스포
+OB_VS_R:6	-
+ORDER:4	-
+ORDER:5	FA 계약 조건에 위반되므로 교체할 수 없습니다.
+ORDER:50	-
+OREPENA:0	-
+OREPENA:1	이 파일에 새로 저장합니다. 괜찮습니까?
+OREPENA:2	이 파일에 덮어씁니다./{1}(기존 파일은 지워집니다)/{0}괜찮습니까?
+OREPENA:3	명감을 저장하지 않고 끝냅니다. 괜찮습니까?
+OREPENA:4	년
+OREPENA:7	경기 중 날씨 변화 여부를 설정할 수 있습니다.
+OREPENA:9	선수의 실책 여부를 설정할 수 있습니다.
+OREPENA:11	게임 설정 및 조작 옵션을 설정하는 화면입니다.
+OREPENA:12	파워프로 추천 조작 타입입니다.
+OREPENA:13	방향키로 루를 지정하는 타입입니다.
+OREPENA:18	미트 커서가 어느 정도 자동으로 공 위치에 가까워집니다.
+OREPENA:28	잔여
+OREPENA:29	년 대출
+OREPENA:30	골프 대회
+OREPENA:31	팬 사인회
+OREPENA:32	키미타
+OREPENA:33	사모토
+OREPENA:34	콘노
+OREPENA:35	안노
+OREPENA:36	엔다
+OREPENA:37	인센티브 없음
+OREPENA:39	A클래스
+OREPENA:40	골든글러브
+OREPENA:41	어떤 타이틀
+OREPENA:42	자네가 와 주면 든든하네.
+OREPENA:43	우리 팀은 연속 우승을 노리고 있네! 함께 황금기를 만들어 보세!
+OREPENA:44	우린 작년 우승팀일세! 올해는 함께 일본 제일을 노리세!
+OREPENA:45	우리는 작년에 꼴찌였네... 그래서 자네의 힘이 필요하네!
+OREPENA:46	올해야말로 우승하려 벼르고 있네! 우승하면 보답도 클 걸세!
+OREPENA:47	우린 자네처럼 4번에 맞는 강타자가 필요하네!
+OREPENA:48	자네의 타격 센스를 아주 높이 평가하고 있네!
+OREPENA:49	우리는 프로 선수로서 자네의 카리스마를 높이 평가하네.
+OREPENA:50	자네 같은 베테랑이 와 주면 정말 든든하겠네!
+OREPENA:51	꼭 우리 팀에 와서 중심이 되어 선수들을 이끌어 주게!
+OREPENA:52	선발의 기둥으로 기대하네.
+OREPENA:53	야구계 보배로 극진히 모시겠네. 꼭 우리 팀에 와 주게!
+OREPENA:54	원래 둥지로 돌아와 심기일전해 뛰어 보지 않겠나?
+OREPENA:55	다른 구단의 제의가 없었으니 포기하고 돌아오게나.
+OREPENA:56	일
+OREPENA:57	마유미
+OREPENA:58	사유리
+OREPENA:59	아나운서
+OREPENA:60	간호사
+OREPENA:61	승무원
+OREPENA:62	아이돌
+OREPENA:63	캐디
+OREPENA:64	열성팬
+OREPENA:65	행사 모델
+OREPENA:66	소꿉친구
+OREPENA:67	수비
+OREPENA:68	제구
+OREPENA:69	스태미나
+OREPENA:70	변화구
+OREPENA:71	가솔린 탱크
+OREPENA:73	닥터 K
+OREPENA:74	서브마린
+OREPENA:75	연승 스토퍼
+OREPENA:76	연패 스토퍼
+OREPENA:77	유리 에이스
+OREPENA:78	터프 에이스
+OREPENA:79	미스터 퍼펙트
+OREPENA:80	타격의 신
+OREPENA:81	플라밍고
+OREPENA:82	파란배트
+OREPENA:83	빨간배트
+OREPENA:84	좌완킬러
+OREPENA:85	번트 장인
+OREPENA:86	아치스트
+OREPENA:87	미스터 끝내기
+OREPENA:88	천재 타자
+OREPENA:89	위타천
+OREPENA:90	유틸리티 플레이어
+OREPENA:91	자이언츠 킬러
+OREPENA:92	주니치킬러
+OREPENA:93	잉어 킬러
+OREPENA:94	제비 킬러
+OREPENA:95	한신 킬러
+OREPENA:96	오릭스 킬러
+OREPENA:97	닛폰햄 킬러
+OREPENA:98	세이부킬러
+OREPENA:99	긴테쓰킬러
+OREPENA:100	롯데 킬러
+OREPENA:101	호크스 킬러
+OREPENA:102	미스터 자이언츠
+OREPENA:103	미스터 드래건스
+OREPENA:104	미스터 카프
+OREPENA:105	미스터 스왈로스
+OREPENA:106	미스터 베이스타스
+OREPENA:107	미스터 타이거스
+OREPENA:108	미스터 블루웨이브
+OREPENA:109	미스터 파이터스
+OREPENA:110	미스터 라이온스
+OREPENA:111	미스터 버펄로스
+OREPENA:112	미스터 마린스
+OREPENA:113	미스터 호크스
+OREPENA:114	미스터 프로야구
+OREPENA:115	시리즈맨
+OREPENA:117	원더보이
+OREPENA:118	골든 루키
+OREPENA:119	슈퍼 루키
+OREPENA:120	플레이보이
+OREPENA:121	선수회장
+OREPENA:122	연습벌레
+OREPENA:123	자동차광
+OREPENA:124	상품 헌터
+OREPENA:125	빅마우스
+OREPENA:126	다둥이아빠
+OREPENA:127	댄디
+OREPENA:128	항구의
+OREPENA:129	호랑이
+OREPENA:130	나니와의
+OREPENA:131	사자의
+OREPENA:132	용의
+OREPENA:133	강철
+OREPENA:134	유리의
+OREPENA:135	푸른
+OREPENA:136	붉은
+OREPENA:137	작은
+OREPENA:138	커다란
+OREPENA:139	사랑
+OREPENA:140	최후의
+OREPENA:141	밤의
+OREPENA:142	돌아온
+OREPENA:143	떠도는
+OREPENA:144	구계제일
+OREPENA:145	중년의
+OREPENA:146	애딸린
+OREPENA:147	소형차
+OREPENA:148	스포츠카A
+OREPENA:149	스포츠카B
+OREPENA:150	고급 스포츠카A
+OREPENA:151	고급 스포츠카B
+OREPENA:152	세단A
+OREPENA:153	미니밴
+OREPENA:154	스쿠터
+OREPENA:155	중형바이크
+OREPENA:156	대형바이크
+OREPENA:157	게임 소프트
+OREPENA:158	디카
+OREPENA:159	포트
+OREPENA:160	파스
+OREPENA:161	영양 드링크
+OREPENA:162	샴푸&린스
+OREPENA:163	골프공
+OREPENA:164	주스
+OREPENA:165	커피 선물 세트
+OREPENA:168	세트
+OREPENA:169	케이스
+OREPENA:170	차고 없음
+OREPENA:171	차고 1대분 포함
+OREPENA:172	차고 2대분 포함
+OREPENA:173	희망 소비자 가격
+OREPENA:174	티 배팅
+OREPENA:175	프리 배팅
+OREPENA:177	타격폼 점검
+OREPENA:179	러닝
+OREPENA:180	대시
+OREPENA:181	베이스 러닝
+OREPENA:182	펑고
+OREPENA:184	투구연습
+OREPENA:185	투구폼 점검
+OREPENA:187	변화구연습
+OREPENA:188	재활
+OREPENA:189	1루수 전향
+OREPENA:190	2루수 전향
+OREPENA:191	3루수 전향
+OREPENA:192	유격수 전향
+OREPENA:193	외야수 전향
+OREPENA:194	포수 전향
+OREPENA:195	투수 전향
+OREPENA:196	양타
+OREPENA:197	타격폼 변경
+OREPENA:198	투구폼 변경
+OREPENA:199	올해 성적 등을 제시해 연봉 인상을 협상합니다.
+OREPENA:200	연습 방법 추가나 전력 보강 등 다양한 제안을 합니다.
+OREPENA:201	계약서에 사인해 계약 갱신을 종료합니다.
+OREPENA:205	홀드
+OREPENA:206	타이틀
+OREPENA:207	베스트나인
+OREPENA:209	부상
+OREPENA:210	 협상에 씁니다.
+OREPENA:211	 협상했습니다.
+OREPENA:212	연습 메뉴 추가
+OREPENA:213	타격코치 변경
+OREPENA:214	투수코치 변경
+OREPENA:215	수비주루코치 변경
+OREPENA:216	 제안합니다.
+OREPENA:217	 제안했습니다.
+OREPENA:218	지금껏 만난 여자친구 확인. 결정 버튼으로 프러포즈도 가능합니다.
+OREPENA:219	약혼 중입니다.
+OREPENA:220	저, 누구신지요?
+OREPENA:221	누구였죠?
+OREPENA:222	일단 체크 중이니까.
+OREPENA:223	그보다 당신 누구?
+OREPENA:224	오빠 힘내~.
+OREPENA:225	요즘 이따금 눈에 띄는 것 같아.
+OREPENA:226	부상 조심해.
+OREPENA:227	경기 나왔던가?
+OREPENA:228	그보다 야구에 관심 없거든~.
+OREPENA:229	다정한 오빠야.
+OREPENA:230	원정 오시면 가게에 들르세요!
+OREPENA:231	요즘 조금 신경 쓰이네...
+OREPENA:232	사인 받아 둬야지!
+OREPENA:233	아! 본 적 있어~!
+OREPENA:234	소중한 오빠야.
+OREPENA:235	항상 경기 보고 있어요! 힘내세요!
+OREPENA:236	옛날부터 팬이에요!
+OREPENA:237	진짜 대박! 완전 멋있어!
+OREPENA:238	당신을 위해 특제 메뉴를 준비했답니다.
+OREPENA:239	몸조심해. 다치면 정성껏 간호해 줄게!
+OREPENA:240	다음에 같이 여행 가요.
+OREPENA:241	다음에 독점 인터뷰하게 해 주세요!
+OREPENA:242	땅끝까지라도 쫓아갈 거야!
+OREPENA:243	서로 좀 더 한가하면 좋을 텐데. 자주 만날 수 있잖아!
+OREPENA:244	쉬는 날 같이 골프 칠까!
+OREPENA:245	먹여 살려줘!
+OREPENA:246	유카만의 오빠야.
+OREPENA:247	연봉이 1억이라면...
+OREPENA:248	수입이 좀 더 있으면..
+OREPENA:249	이 수입으론 못 살아가.
+OREPENA:250	수입이 불안하네요...
+OREPENA:251	오빠 돈 더 많이 벌어!
+OREPENA:252	그보다 차도 없는 거야!?
+OREPENA:253	멋진 스포츠카 좀 타고 다녀!
+OREPENA:254	더 좋은 차를 타면 좋겠어.
+OREPENA:255	오빠, 차 타고 다녀!
+OREPENA:256	더 좋은 집에서 살아.
+OREPENA:257	숙소 생활로는 말도 안 돼.
+OREPENA:258	숙소면 같이 못 살잖아.
+OREPENA:259	같이 살 곳만 있다면...
+OREPENA:260	오빠, 집 사 줘~!
+OREPENA:261	오빠, 더 유명해져야 해!
+OREPENA:262	비시즌 결혼식이 기대돼요!
+OREPENA:263	비시즌 결혼식 기대돼!
+OREPENA:264	비시즌 결혼식 기대된다!
+OREPENA:265	비시즌 결혼 완전 기대~!
+OREPENA:266	에게 청혼합니다.
+OREPENA:267	필요합니다
+OREPENA:269	실패할 경우 돌이킬 수 없게 될 수도 있습니다. 신중히 생각해 주세요.
+OREPENA:270	비시즌 일정이 꽉 차 식 올릴 틈이 없습니다.
+OREPENA:271	결혼자금이 부족합니다
+OREPENA:272	숙소에선 결혼 못 합니다.
+OREPENA:273	지금은 식장 예약이 늦었습니다. 프러포즈는 시즌 중에 하세요.
+OREPENA:274	이미 비시즌이 끝났습니다. 프러포즈는 시즌 중에 하세요.
+OREPENA:275	번트 ◎
+OREPENA:276	일발 맞기 쉽게
+OREPENA:277	부상 적은 몸
+OREPENA:278	부상 잦은 몸
+OREPENA:279	속삭임 전술
+OREPENA:280	슈트 회전
+OREPENA:281	 익혔다!
+OREPENA:282	 되었다.
+OREPENA:283	 상승했다!
+OREPENA:284	 되고 말았다.
+OREPENA:285	 되고 말았다.
+OREPENA:286	하기 쉬워졌다.
+OREPENA:287	에 강해졌다!
+OREPENA:288	에 약해졌다.
+OREPENA:289	 사라졌다.
+OREPENA:290	 아니게 됐다
+OREPENA:291	 하락했다.
+OREPENA:292	 없어졌다.
+OREPENA:293	하기 어려워졌다.
+OREPENA:294	이 설정으로 시작합니다.
+OREPENA:296	야구 마지막 날
+OREPENA:297	주로 배트 컨트롤을 높입니다
+OREPENA:298	타격력을 고루 높입니다
+OREPENA:299	비거리를 늘립니다
+OREPENA:300	타격폼을 조정해 컨디션을 유지합니다
+OREPENA:301	코치의 조언으로 타격 특훈을 합니다
+OREPENA:302	하체를 키워 기초를 다집니다
+OREPENA:303	순발력 향상
+OREPENA:304	실전적 주루 기술을 익힙니다
+OREPENA:305	수비력 향상
+OREPENA:306	코치의 조언으로 수비 특훈을 합니다
+OREPENA:307	무거운 공으로 알차게 단련합니다
+OREPENA:308	제구, 스태미나를 높입니다
+OREPENA:309	투구폼을 조정해 컨디션을 유지합니다
+OREPENA:310	이너 머슬을 단련합니다
+OREPENA:311	변화구를 갈고닦습니다
+OREPENA:312	어깨 단련
+OREPENA:313	쉬며 피로를 풉니다
